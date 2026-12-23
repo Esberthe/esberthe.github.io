@@ -29,6 +29,17 @@ Clique sur « Commit changes ». Le texte apparaît après la reconstruction du 
 
 Copie `_work/_modele-adobe-portfolio.md` et suis les étapes écrites dedans.
 
+## Ajouter un design
+
+1. Dépose l'image dans `assets/img/work` (« Add file », puis « Upload files »). Évite les espaces et les accents dans le nom.
+2. Ouvre `_work/designs.md`, clique sur le crayon et ajoute une ligne juste sous `gallery:`, avec deux espaces au début :
+
+```
+  - { src: /assets/img/work/mon-design.jpg, alt: "Ce que montre l'image" }
+```
+
+3. Clique sur « Commit changes ». Les 10 premiers designs de la liste apparaissent aussi à l'accueil.
+
 ## Voir le site sur son ordinateur
 
 ```
