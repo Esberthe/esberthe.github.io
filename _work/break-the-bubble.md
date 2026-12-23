@@ -364,7 +364,39 @@ gallery:
       They thought if they broke us one by one, we'd disappear. Instead, we found each other in the cracks. The journalist who was doxxed taught the next one how to disappear from search results. The developer who was harassed built tools so others could protect themselves. The survivor who had no support created the network she needed. The lawyer who couldn't afford help now offers it pro bono. Every wound became wisdom shared. Every battle fought made the path clearer for the next.
 
       To survivors: You don't have to be unbreakable. You need people who help you rebuild. To allies: Ask "What do you need?" then show up. Consistently. Resistance is collective. Always has been.
-  - { src: /assets/img/work/bubble-profit.webp, alt: "Profit over safety", caption: Day 13 }
+  - src: /assets/img/work/bubble-profit.webp
+    alt: "Profit over safety"
+    caption: Day 13
+    text: |
+      <div lang="fr" markdown="1">
+
+      Vous êtes dans un bar. Quelqu'un vous harcèle. Vous allez voir le barman.
+      Le barman dit : "Merci de nous le signaler. On prend la sécurité au sérieux."
+      Puis il retourne à son travail. L'homme qui vous harcelait ? Toujours au bar. Toujours en train de chercher sa prochaine cible.
+      Vous voyez d'autres femmes s'approcher de lui. Vous voulez les avertir. Mais le barman ne fait rien.
+      Absurde, non ?
+      Pourtant, c'est exactement ce qui se passe sur les dating apps. Chaque jour.
+
+      Il y a bien des cas au quotidien comme [celle-ci](https://www.cbsnews.com/colorado/news/stephen-matthews-sentenced-158-years-drugging-sexually-assaulting-women-met-dating-apps-cardiologist/)
+
+      Les plateformes vous promettent :
+      ✓ "Nous prenons votre sécurité au sérieux"
+      ✓ "Signalez tout comportement inapproprié"
+      ✓ "Nous sommes là pour vous"
+
+      La réalité :
+      ✗ Systèmes de signalement débordés ou non fonctionnels
+      ✗ Réponses qui prennent des semaines, des mois, ou qui ne viennent jamais
+      ✗ Prédateurs qui créent de nouveaux comptes en 2 minutes
+      ✗ Aucune vérification d'antécédents
+      ✗ Bannissements faciles à contourner
+      ✗ Parfois, les victimes sont bannies au lieu des agresseurs
+
+      💬 À toutes les femmes qui ont vécu ça :
+      Vous n'êtes pas seule. Vous n'avez rien fait de mal. Vous méritiez mieux.
+      Le système vous a échouée. Pas l'inverse.
+
+      </div>
   - src: /assets/img/work/bubble-laws.webp
     alt: "Laws can save lives"
     caption: Day 14
