@@ -7,7 +7,7 @@ image: /assets/img/work/bubble-intro.webp
 image_alt: "Break the Bubble poster: 16 days, 16 myths, 16 truths"
 in_order: true          
 gallery:
-  - { src: /assets/img/work/bubble-01.webp, alt: "Break the silence, not women", caption: Day 1 }
+  - { year: 2025, src: /assets/img/work/bubble-01.webp, alt: "Break the silence, not women", caption: Day 1 }
   - { src: /assets/img/work/bubble-02.webp, alt: "Online harm, offline scars", caption: Day 2 }
   - { src: /assets/img/work/bubble-03.webp, alt: "Your silence has a cost", caption: Day 3 }
   - { src: /assets/img/work/bubble-04.webp, alt: "The cost of boys will be boys", caption: Day 4 }
@@ -43,9 +43,10 @@ gallery:
       They thought if they broke us one by one, we'd disappear. Instead, we found each other in the cracks. The journalist who was doxxed taught the next one how to disappear from search results. The developer who was harassed built tools so others could protect themselves. The survivor who had no support created the network she needed. The lawyer who couldn't afford help now offers it pro bono. Every wound became wisdom shared. Every battle fought made the path clearer for the next.
 
       To survivors: You don't have to be unbreakable. You need people who help you rebuild. To allies: Ask "What do you need?" then show up. Consistently. Resistance is collective. Always has been.
-  - { src: /assets/img/work/bubble-profit.webp, alt: "Profit over safety" }
+  - { src: /assets/img/work/bubble-profit.webp, alt: "Profit over safety", caption: Day 13 }
   - src: /assets/img/work/bubble-laws.webp
     alt: "Laws can save lives"
+    caption: Day 14
     text: |
       **She learned to fight back.**
       Not just with fists. With laws.

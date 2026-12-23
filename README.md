@@ -40,6 +40,16 @@ Copie `_work/_modele-adobe-portfolio.md` et suis les étapes écrites dedans.
 
 3. Clique sur « Commit changes ». Les 10 premiers designs de la liste apparaissent aussi à l'accueil.
 
+## Ajouter une année à Break the Bubble
+
+1. Dépose les affiches dans `assets/img/work`.
+2. Ouvre `_work/break-the-bubble.md` et ajoute les lignes juste sous `gallery:`, au-dessus de 2025. Mets `year:` seulement sur la première affiche de l'année, c'est ce qui affiche le titre :
+
+```
+  - { year: 2026, src: /assets/img/work/bubble-2026-01.jpg, alt: "Titre de l'affiche", caption: Day 1 }
+  - { src: /assets/img/work/bubble-2026-02.jpg, alt: "Titre de l'affiche", caption: Day 2 }
+```
+
 ## Voir le site sur son ordinateur
 
 ```

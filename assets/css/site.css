@@ -123,6 +123,8 @@ cite{font-size:17px;font-style:normal;font-weight:500}
 .project .body img{max-height:620px;width:auto;margin:0 auto 12px}
 .gallery{columns:3 300px;column-gap:20px;padding:clamp(36px,5vw,72px) var(--gut) 0}
 .gallery.in-order{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));align-items:start}
+.gallery .year{column-span:all;grid-column:1/-1;margin:0 0 8px;font-size:clamp(40px,6vw,72px);line-height:1}
+.gallery figure+.year{margin-top:48px}
 .gallery figure{margin:0 0 20px;break-inside:avoid}
 .gallery img{width:100%}
 .gallery figcaption{padding:10px 0 6px;font-size:17px;line-height:1.5}

@@ -14,6 +14,7 @@ layout: default
   {% if page.gallery %}
   <div class="gallery{% if page.in_order %} in-order{% endif %}">
   {% for g in page.gallery %}
+    {% if g.year %}<h2 class="year">{{ g.year }}</h2>{% endif %}
     <figure><img src="{{ g.src | relative_url }}" alt="{{ g.alt | escape }}" loading="lazy">{% if g.caption or g.text %}<figcaption>{% if g.caption %}<strong>{{ g.caption }}</strong>{% endif %}{{ g.text | markdownify }}</figcaption>{% endif %}</figure>
   {% endfor %}
   </div>
