@@ -101,7 +101,6 @@ cite{font-size:17px;font-style:normal;font-weight:500}
 
 /* Pages de liste */
 .index{padding:clamp(36px,6vw,84px) var(--gut) clamp(48px,7vw,100px)}
-.lilac{background:var(--lilac)}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}
 .filters button{font:500 16px/1 Figtree,system-ui,sans-serif;color:inherit;background:none;border:1.5px solid var(--ink);border-radius:3px;min-height:44px;padding:0 16px;cursor:pointer}
 .filters [aria-pressed=true]{background:var(--ink);color:#fff}
