@@ -31,7 +31,7 @@
 <footer class="foot">
   <img src="{{ '/assets/img/hero/signature.webp' | relative_url }}" alt="Esberthe Elisée" width="1109" height="168">
   <p>
-    <a href="https://www.instagram.com/{{ site.instagram_username }}">Instagram</a>
+    {% if site.instagram_username %}<a href="https://www.instagram.com/{{ site.instagram_username }}">Instagram</a>{% endif %}
     <a href="{{ site.linkedin_url }}">LinkedIn</a>
     <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
   </p>
