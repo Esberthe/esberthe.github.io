@@ -3,7 +3,7 @@
 
 :root{
   color-scheme:light;
-  --pink:#ca7293; --peach:#ffd3b8; --orange:#fb5a0b; --ink:#17100f; --paper:#fff;
+  --pink:#ca7293; --blush:#f9d0dd; --orange:#fb5a0b; --ink:#17100f; --paper:#fff;
   --gut:max(5vw,18px);
 }
 *{box-sizing:border-box;min-width:0}
@@ -72,7 +72,7 @@ strong{font-weight:700}
 .pair p{margin:0}
 
 /* Textes */
-.writing{background:var(--peach);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,90px);padding:clamp(48px,7vw,100px) var(--gut)}
+.writing{background:var(--blush);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,90px);padding:clamp(48px,7vw,100px) var(--gut)}
 blockquote{margin:clamp(24px,4vw,56px) 0 0;font-size:clamp(20px,2vw,27px);line-height:1.4;font-style:italic}
 blockquote p{margin-bottom:.5em}
 cite{font-size:17px;font-style:normal;font-weight:500}
@@ -101,7 +101,7 @@ cite{font-size:17px;font-style:normal;font-weight:500}
 
 /* Pages de liste */
 .index{padding:clamp(36px,6vw,84px) var(--gut) clamp(48px,7vw,100px)}
-.peach{background:var(--peach)}
+.blush{background:var(--blush)}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}
 .filters button{font:500 16px/1 Figtree,system-ui,sans-serif;color:inherit;background:none;border:1.5px solid var(--ink);border-radius:3px;min-height:44px;padding:0 16px;cursor:pointer}
 .filters [aria-pressed=true]{background:var(--ink);color:#fff}
@@ -136,7 +136,7 @@ cite{font-size:17px;font-style:normal;font-weight:500}
 .post .text h2{font-size:30px;margin-top:1.6em}
 .post .text p{margin-bottom:1.3em}
 .post hr{border:0;border-top:1px solid;margin:2.5em 0;opacity:.4}
-.next{display:flex;flex-wrap:wrap;gap:14px 40px;padding:clamp(36px,5vw,64px) var(--gut);margin-top:clamp(36px,5vw,64px);background:var(--peach)}
+.next{display:flex;flex-wrap:wrap;gap:14px 40px;padding:clamp(36px,5vw,64px) var(--gut);margin-top:clamp(36px,5vw,64px);background:var(--blush)}
 .next a{font-size:21px;text-decoration:none;padding:6px 0}
 .next a:hover{text-decoration:underline;text-decoration-thickness:1px}
 .next small{display:block;font-size:15px;font-weight:500}
