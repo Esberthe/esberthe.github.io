@@ -1,7 +1,7 @@
 ---
 title: Blog and Website Designing
 order: 3
-color: "#d9691e"
+color: "#f878a6"
 summary: Ama’s Kitchen, a cooking blog about family, culture and connection.
 image: /assets/img/work/amas-kitchen.webp
 image_alt: Glazed chicken wings in a black pan

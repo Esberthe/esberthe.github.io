@@ -6,7 +6,7 @@
 # 3. Remplace les textes ci-dessous. Le projet apparaît tout seul sur la page Work.
 title: Nom du projet
 order: 6                # la position dans la liste
-color: "#b9a4d8"        # la couleur de fond du haut de la page
+color: "#c3b0e0"        # charte : orange #fb5a0b, lilas #c3b0e0, rose #f878a6
 summary: Une phrase qui résume le projet.
 image: /assets/img/work/mon-image.webp
 image_alt: Ce que montre l'image

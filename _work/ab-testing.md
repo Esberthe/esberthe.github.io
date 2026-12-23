@@ -1,7 +1,7 @@
 ---
 title: A/B Testing
 order: 4
-color: "#5f9a63"
+color: "#fb5a0b"
 summary: Two French posters for the Ottawa Food Bank. Which one would work best?
 image: /assets/img/work/food-bank-poster.webp
 image_alt: "Poster: Ce Noël, devenez un héros, with a child hugging a teddy bear in front of a Christmas tree"
