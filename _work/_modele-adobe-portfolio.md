@@ -1,0 +1,18 @@
+---
+# MODÈLE pour ajouter un projet de ton ancien Adobe Portfolio.
+# 1. Copie ce fichier dans le même dossier _work, sans le "_" au début du nom,
+#    par exemple : _work/mon-projet.md (la page sera /work/mon-projet/).
+# 2. Dépose tes images dans assets/img/work/.
+# 3. Remplace les textes ci-dessous. Le projet apparaît tout seul sur la page Work.
+title: Nom du projet
+order: 6                # la position dans la liste
+color: "#b9a4d8"        # la couleur de fond du haut de la page
+summary: Une phrase qui résume le projet.
+image: /assets/img/work/mon-image.webp
+image_alt: Ce que montre l'image
+# link: https://exemple.com        (facultatif)
+# link_label: Voir le projet       (facultatif)
+gallery:
+  - { src: /assets/img/work/mon-image-2.webp, alt: "Description", caption: "Légende facultative" }
+---
+Écris ici l'histoire du projet.

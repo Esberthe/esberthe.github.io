@@ -1,0 +1,86 @@
+---
+layout: default
+body_class: home
+---
+{% assign i = '/assets/img/hero/' | relative_url %}
+<section class="hero">
+  <div class="stage">
+    <h1><img class="h-always" src="{{ i }}always.webp" alt="Always"> <img class="h-unf" src="{{ i }}unforgettable.webp" alt="Unforgettable"></h1>
+    <img class="logo meta" src="{{ i }}meta.webp" alt="Meta">
+    <img class="logo canva" src="{{ i }}canva.webp" alt="Canva">
+    <img class="logo hubspot" src="{{ i }}hubspot.webp" alt="HubSpot">
+    <img class="logo wix" src="{{ i }}wix.webp" alt="Wix">
+    <img class="logo express" src="{{ i }}express.webp" alt="Adobe Express">
+    <img class="logo instagram" src="{{ i }}instagram.webp" alt="Instagram">
+    <img class="logo lightroom" src="{{ i }}lightroom.webp" alt="Adobe Lightroom">
+    <img class="logo charts" src="{{ i }}charts.webp" alt="">
+    <img class="logo mailchimp" src="{{ i }}mailchimp.webp" alt="Mailchimp">
+    <img class="logo wordpress" src="{{ i }}wordpress.webp" alt="WordPress">
+    <img class="logo analytics" src="{{ i }}analytics.webp" alt="Google Analytics">
+    <img class="signature" src="{{ i }}signature.webp" alt="Esberthe Elisée">
+    <img class="arrow" src="{{ i }}arrow.webp" alt="">
+    <img class="portrait" src="{{ i }}portrait.webp" alt="Portrait of Esberthe Elisée, smiling, in a lilac cardigan">
+  </div>
+</section>
+
+{% assign w = '/assets/img/work/' | relative_url %}
+<section class="bubble">
+  <div class="intro">
+    <h2>16 days of activism</h2>
+    <p>I imagined Break the Bubble, a campaign designed to raise awareness during the 16 Days of Activism Against Gender-Based Violence. Though fictional, it captures my vision of what a powerful, thought-provoking initiative could look like.</p>
+    <a class="btn" href="{{ '/work/break-the-bubble/' | relative_url }}">See the campaign</a>
+  </div>
+  <div class="strip" tabindex="0" role="group" aria-label="Campaign posters">
+    <img src="{{ w }}bubble-intro.webp" alt="Break the Bubble: 16 days, 16 myths, 16 truths" width="1024" height="1024">
+    <img src="{{ w }}bubble-01.webp" alt="Break the silence, not women" width="1024" height="1024" loading="lazy">
+    <img src="{{ w }}bubble-03.webp" alt="Your silence has a cost" width="1024" height="1024" loading="lazy">
+    <img src="{{ w }}bubble-06.webp" alt="Deepfakes, deep wounds" width="1024" height="1024" loading="lazy">
+    <img src="{{ w }}bubble-08.webp" alt="Violence knows your identity" width="1024" height="1024" loading="lazy">
+    <img src="{{ w }}bubble-together.webp" alt="Together we rise" width="1024" height="1024" loading="lazy">
+  </div>
+</section>
+
+<section class="pair">
+  <a href="{{ '/work/leadership/' | relative_url }}">
+    <img src="{{ w }}student-handbook.webp" alt="Poster for the free AéTSA student handbook" loading="lazy">
+    <h2>Leadership experience</h2>
+    <p>Website and marketing for the Telfer Students’ Association (AéTSA).</p>
+  </a>
+  <a href="{{ '/work/amas-kitchen/' | relative_url }}">
+    <img src="{{ w }}amas-kitchen.webp" alt="Glazed chicken wings in a black pan" loading="lazy">
+    <h2>Blog and Website Designing</h2>
+    <p>Ama’s Kitchen, where every recipe tells a story.</p>
+  </a>
+  <a href="{{ '/work/ab-testing/' | relative_url }}">
+    <img src="{{ w }}food-bank-a.webp" alt="French Ottawa Food Bank poster with a child hugging a teddy bear" loading="lazy">
+    <h2>A/B Testing</h2>
+    <p>Two posters for the Ottawa Food Bank. Which one would work best?</p>
+  </a>
+</section>
+
+<section class="writing">
+  <div>
+    <h2>Esberthe’s thoughts</h2>
+    <p>Poems and stories in French, Kreyòl and English.</p>
+    <blockquote lang="fr">
+      <p>Je suis différente et cela me plait<br>Le peintre par excellence, avec son chevalet<br>M’a ainsi faite, il y a de quoi être fière</p>
+      <cite><a href="{{ '/writing/innocente/' | relative_url }}">Innocente</a></cite>
+    </blockquote>
+  </div>
+  <div>
+    {% assign latest = site.posts | slice: 0, 7 %}
+    {% include writing-list.html posts=latest %}
+    <a class="btn" href="{{ '/writing/' | relative_url }}">Read all {{ site.posts | size }} texts</a>
+  </div>
+</section>
+
+<section class="designs">
+  <h2>Designs</h2>
+  <a class="mosaic" href="{{ '/work/designs/' | relative_url }}" aria-label="See all designs">
+    {% assign d = site.work | where: 'slug', 'designs' | first %}
+    {% for g in d.gallery limit: 10 %}<img src="{{ g.src | relative_url }}" alt="{{ g.alt | escape }}" loading="lazy">{% endfor %}
+  </a>
+  <a class="btn" href="{{ '/work/designs/' | relative_url }}">See all designs</a>
+</section>
+
+{% include contact.html %}

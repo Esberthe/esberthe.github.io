@@ -1,0 +1,9 @@
+<ul class="texts">
+{% for post in include.posts %}
+  <li data-lang="{{ post.lang | join: ' ' }}"><a href="{{ post.url | relative_url }}">
+    <span class="t" lang="{{ post.lang[0] }}">{{ post.title }}</span>
+    <span class="m">{% include lang.html of=post.lang %}</span>
+    <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%Y' }}</time>
+  </a></li>
+{% endfor %}
+</ul>

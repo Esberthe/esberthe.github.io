@@ -1,0 +1,25 @@
+---
+layout: default
+---
+<article class="project" style="--c: {{ page.color | default: '#b9a4d8' }}">
+  <header>
+    <div>
+      <h1>{{ page.title }}</h1>
+      <p>{{ page.summary }}</p>
+      {% if page.link %}<a class="btn" href="{{ page.link }}">{{ page.link_label | default: 'Visit' }}</a>{% endif %}
+    </div>
+    {% if page.image %}<img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}">{% endif %}
+  </header>
+  <div class="body">{{ content }}</div>
+  {% if page.gallery %}
+  <div class="gallery{% if page.in_order %} in-order{% endif %}">
+  {% for g in page.gallery %}
+    <figure><img src="{{ g.src | relative_url }}" alt="{{ g.alt | escape }}" loading="lazy">{% if g.caption or g.text %}<figcaption>{% if g.caption %}<strong>{{ g.caption }}</strong>{% endif %}{{ g.text | markdownify }}</figcaption>{% endif %}</figure>
+  {% endfor %}
+  </div>
+  {% endif %}
+  {% assign works = site.work | sort: 'order' %}
+  <nav class="next" aria-label="Other projects">
+    {% for w in works %}{% unless w.url == page.url %}<a href="{{ w.url | relative_url }}">{{ w.title }}</a>{% endunless %}{% endfor %}
+  </nav>
+</article>

@@ -1,0 +1,17 @@
+---
+layout: default
+title: Writing
+permalink: /writing/
+summary: Poems and stories by Esberthe Elisée in French, Kreyòl and English.
+---
+<section class="index lilac">
+  <h1>Writing</h1>
+  <p>Poems and stories in French, Kreyòl and English.</p>
+  <div class="filters" role="group" aria-label="Filter by language">
+    <button type="button" data-filter="" aria-pressed="true">All</button>
+    <button type="button" data-filter="fr" aria-pressed="false">Français</button>
+    <button type="button" data-filter="ht" aria-pressed="false">Kreyòl</button>
+    <button type="button" data-filter="en" aria-pressed="false">English</button>
+  </div>
+  {% include writing-list.html posts=site.posts %}
+</section>

@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<article class="post{% if page.image %} has-image{% endif %}">
+  <header>
+    <h1>{{ page.title }}</h1>
+    <p>{% include lang.html of=page.lang %}, <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%Y' }}</time></p>
+  </header>
+  {% if page.image %}<img class="lead" src="{{ page.image | relative_url }}" alt="">{% endif %}
+  <div class="text">{{ content }}</div>
+  <nav class="next" aria-label="Other texts" lang="en">
+    {% if page.previous %}<a href="{{ page.previous.url | relative_url }}"><small>Earlier</small>{{ page.previous.title }}</a>{% endif %}
+    {% if page.next %}<a href="{{ page.next.url | relative_url }}"><small>Later</small>{{ page.next.title }}</a>{% endif %}
+  </nav>
+</article>
