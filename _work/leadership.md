@@ -1,7 +1,7 @@
 ---
 title: Leadership experience
 order: 2
-color: "#f9d0dd"
+color: "#c3b0e0"
 summary: Director of Website Design, then VP of Marketing, at the Telfer Students’ Association (AéTSA).
 image: /assets/img/work/student-handbook.webp
 image_alt: Poster inviting students to claim their free AéTSA student handbook

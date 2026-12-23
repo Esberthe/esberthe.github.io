@@ -9,7 +9,7 @@ summary: Campaigns, websites, tests and designs by Esberthe Elisée.
   {% assign works = site.work | sort: 'order' %}
   <ul class="works">
   {% for w in works %}
-    <li style="--c: {{ w.color | default: '#f9d0dd' }}"><a href="{{ w.url | relative_url }}">
+    <li style="--c: {{ w.color | default: '#c3b0e0' }}"><a href="{{ w.url | relative_url }}">
       <span class="pic">{% if w.image %}<img src="{{ w.image | relative_url }}" alt="{{ w.image_alt | escape }}">{% endif %}</span>
       <span class="what"><strong>{{ w.title }}</strong>{{ w.summary }}</span>
     </a></li>
