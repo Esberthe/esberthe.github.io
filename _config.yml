@@ -28,4 +28,9 @@ defaults:
 plugins:
   - jekyll-feed
 
+# Dans un fichier .md, chaque retour à la ligne est gardé : pratique pour les poèmes.
+kramdown:
+  input: GFM
+  hard_wrap: true
+
 exclude: [README.md, LICENSE, Gemfile, Gemfile.lock, vendor]
