@@ -2,7 +2,7 @@
 title: Designs
 slug: designs
 order: 5
-color: "#c3b0e0"
+color: "#f9d0dd"
 summary: Social media posts, posters and photographs.
 image: /assets/img/work/design-15.webp
 image_alt: "Love at first height poster for Les Cascades"
