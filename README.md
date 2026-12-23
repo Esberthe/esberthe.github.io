@@ -62,7 +62,7 @@ Change les deux versions. N'utilise pas de guillemets droits `"` à l'intérieur
 
 ## Ajouter le texte d'une affiche
 
-Dans `_work/break-the-bubble.md`, sous l'affiche, ajoute `text: |` puis ton texte, avec six espaces au début de chaque ligne (regarde Day 1 comme modèle). Il apparaît sous « Read the text ».
+Dans `_work/break-the-bubble.md`, sous l'affiche, ajoute `text: |` puis ton texte, avec six espaces au début de chaque ligne (regarde Day 1 comme modèle). Il apparaît sous « Read the text ». Pour la version française, ajoute de la même façon `text_fr: |` en dessous.
 
 ## Voir le site sur son ordinateur
 

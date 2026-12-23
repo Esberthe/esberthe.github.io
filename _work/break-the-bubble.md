@@ -26,6 +26,19 @@ gallery:
       ✨ Resources
 
       Because there is #NoExcuse for online abuse.
+    text_fr: |
+      Aujourd'hui marque le début des 16 jours d'activisme contre la violence basée sur le genre (du 25 novembre au 10 décembre), sous le thème choisi par ONU Femmes : « Tous UNiS pour mettre fin à la violence numérique à l'égard des femmes et des filles ».
+      Je lance une campagne personnelle pour sensibiliser à une forme de violence souvent invisible mais profondément nuisible : les abus en ligne contre les femmes et les filles.
+
+      Chaque jour, des femmes subissent du harcèlement, des menaces, du doxxing et de la cybertraque dans des espaces numériques qui devraient leur donner du pouvoir, pas les briser. Derrière chaque écran fissuré, il y a une femme dont la sécurité, la vie privée et la tranquillité ont été envahies.
+
+      Au cours des 15 prochains jours, je partagerai :
+      ✨ Des statistiques révélatrices sur la violence numérique basée sur le genre
+      ✨ Des histoires de résilience et de résistance
+      ✨ Des gestes concrets que nous pouvons TOUS poser pour rendre les espaces en ligne plus sûrs
+      ✨ Des ressources
+
+      Parce qu'il n'y a #PasDExcuse pour les abus en ligne.
   - src: /assets/img/work/bubble-02.webp
     alt: "Online harm, offline scars"
     caption: Day 2
@@ -43,26 +56,22 @@ gallery:
 
       Behind every notification, every comment, every share there’s a woman whose sense of safety has been invaded, both online AND offline.
 
-      <div lang="fr" markdown="1">
-
-      **Jour 2**
-
-      On entend souvent dire « ce n'est qu'en ligne » ou « éteignez simplement votre téléphone ». Mais voici la vérité : ce qui commence en ligne ne reste pas en ligne.
+      Stats from Statistics Canada \| Statistique Canada : <https://lnkd.in/eyr4JMDq>
+    text_fr: |
+      On entend souvent dire « ce n'est qu'en ligne » ou « éteignez simplement votre téléphone ». Mais voici la vérité : ce qui commence en ligne ne reste pas en ligne.
       La violence numérique déteint sur la vie réelle. Un message menaçant se transforme en peur de rentrer seul chez soi. Le doxxing se transforme en inconnus qui se présentent à votre porte.
 
       L'écran peut s'éteindre, mais le traumatisme, lui, reste.
 
-      📊 Le saviez-vous ?
+      📊 Le saviez-vous ?
 
-      - En 2018, 25 % des jeunes adultes (18-29 ans) ont déclaré avoir été victimes de cyberharcèlement.
-      - Le risque de cyberharcèlement est plus élevé chez les jeunes non binaires (52 %), les jeunes des Premières Nations vivant hors réserve (34 %) et les jeunes bénéficiant d'aménagements scolaires (27 %).
-      - 40 % des filles dont les parents ont déclaré qu'elles avaient beaucoup de mal à se faire des amis (ou qu'elles en étaient incapables) étaient des cyberintimidatrices, contre 28 % des garçons.
+      - En 2018, 25 % des jeunes adultes (18-29 ans) ont déclaré avoir été victimes de cyberharcèlement.
+      - Le risque de cyberharcèlement est plus élevé chez les jeunes non binaires (52 %), les jeunes des Premières Nations vivant hors réserve (34 %) et les jeunes bénéficiant d'aménagements scolaires (27 %).
+      - 40 % des filles dont les parents ont déclaré qu'elles avaient beaucoup de mal à se faire des amis (ou qu'elles en étaient incapables) étaient des cyberintimidatrices, contre 28 % des garçons.
 
       Derrière chaque notification, chaque commentaire, chaque partage, il y a une femme dont le sentiment de sécurité a été bafoué, tant en ligne que hors ligne.
 
-      </div>
-
-      Stats from Statistics Canada \| Statistique Canada : <https://lnkd.in/eyr4JMDq>
+      Statistiques de Statistics Canada \| Statistique Canada : <https://lnkd.in/eyr4JMDq>
   - src: /assets/img/work/bubble-03.webp
     alt: "Your silence has a cost"
     caption: Day 3
@@ -102,6 +111,42 @@ gallery:
       💬 How do you think we can better support the mental health of those experiencing online harassment?
 
       Stats from Statistics Canada \| Statistique Canada : <https://lnkd.in/eyr4JMDq>
+    text_fr: |
+      Les notifications ne s'arrêtent jamais. Le traumatisme non plus. 📱💔
+
+      Imaginez : vous vous réveillez avec 47 notifications. La plupart sont des menaces.
+      Vous êtes au travail. Votre téléphone vibre. Encore du harcèlement.
+      Vous essayez de dormir. Les messages repassent en boucle dans votre tête.
+      Voilà la réalité du cyberharcèlement.
+      Ce n'est pas « juste en ligne ». C'est incessant.
+      Il vous suit partout.
+      Il s'infiltre dans votre tranquillité, votre travail, vos relations, votre santé mentale.
+
+      📊 Les conséquences sur leur vie sont dévastatrices :
+
+      12 % des jeunes adultes qui avaient subi de l'intimidation en ligne étaient plus susceptibles de porter sur eux des objets pour se défendre, du sifflet et du gaz poivré jusqu'à, dans certains cas, des couteaux.
+
+      - Anxiété constante et hypervigilance
+      - Dépression et isolement
+      - Troubles du sommeil
+      - Symptômes de stress post-traumatique
+
+      Vous pouvez bloquer un compte. Vous pouvez supprimer une application. Mais vous ne pouvez pas effacer les cicatrices psychologiques.
+      Et voici ce qui aggrave les choses : la société continue de minimiser. « Ignore-les. » « Ne lis pas les commentaires. » « Ce n'est pas la vraie vie. »
+      Mais le traumatisme ? Lui, il est bien réel.
+      Votre silence de témoin a un prix.
+
+      💬 Que pouvons-nous faire ?
+      ✅ Prendre le harcèlement en ligne aussi au sérieux que le harcèlement hors ligne
+      ✅ Offrir du soutien en santé mentale aux survivantes
+      ✅ Tenir les plateformes responsables de leurs protections insuffisantes
+      ✅ Arrêter de blâmer les victimes (« déconnecte-toi »)
+
+      À chaque femme qui endure cela : votre douleur est légitime. Les conséquences sont réelles. Vous méritez d'être en sécurité, en ligne et hors ligne.
+
+      💬 Selon vous, comment mieux soutenir la santé mentale des personnes qui subissent du harcèlement en ligne ?
+
+      Statistiques de Statistics Canada \| Statistique Canada : <https://lnkd.in/eyr4JMDq>
   - src: /assets/img/work/bubble-04.webp
     alt: "The cost of boys will be boys"
     caption: Day 4
@@ -137,6 +182,38 @@ gallery:
       Silence is complicity. Shares have consequences.
 
       Stats from Statistics Canada \| Statistique Canada : <https://lnkd.in/eyr4JMDq> & <https://lnkd.in/eM2wenHq>
+    text_fr: |
+      Parlons de la manosphère, et de pourquoi elle est le problème de tout le monde.
+      Ce ne sont pas juste « des gars qui se défoulent en ligne ». C'est un écosystème florissant de forums, d'influenceurs et d'algorithmes qui déshumanise systématiquement les femmes et radicalise les hommes vers la violence.
+
+      📊 Voici ce que montrent les données :
+
+      - 64 % de la cybervictimisation est commise par des hommes
+      - 73 % des femmes victimes disent que leur harceleur était un homme
+      - 45 % des personnes ayant subi des abus en ligne ont aussi vécu des comportements non désirés en public.
+
+      Selon une étude d'Amnesty International, une femme quelque part dans le monde reçoit un tweet abusif toutes les trente secondes.
+
+      Voici comment ça fonctionne :
+      📱 Un mème « inoffensif » est partagé
+      🔄 Les algorithmes récompensent le contenu extrême
+      💬 Les sections de commentaires radicalisent
+      🎯 Des femmes deviennent des cibles : doxxées, harcelées, menacées
+      ⚡ La haine en ligne devient de la violence hors ligne
+
+      Des forums d'incels aux influenceurs « mâles alpha » suivis par des millions de personnes, ce contenu n'existe pas en vase clos.
+      Chaque partage. Chaque j'aime. Chaque algorithme contribue à normaliser la déshumanisation des femmes.
+      Et quand la haine est normalisée ? La violence n'est pas loin.
+
+      Nous devons :
+      ✅ Tenir les plateformes responsables d'amplifier la misogynie
+      ✅ Exclure des plateformes les créateurs qui profitent de la haine
+      ✅ Dénoncer la misogynie ordinaire quand nous la voyons
+      ✅ Enseigner une littératie numérique qui reconnaît la radicalisation
+
+      Le silence est une complicité. Les partages ont des conséquences.
+
+      Statistiques de Statistics Canada \| Statistique Canada : <https://lnkd.in/eyr4JMDq> et <https://lnkd.in/eM2wenHq>
   - src: /assets/img/work/bubble-05.webp
     alt: "Your body, their weapon"
     caption: Day 5
@@ -167,6 +244,33 @@ gallery:
       ✅ Support: Fund removal services and mental health resources for survivors
 
       Stats from <https://lnkd.in/eeWzx3Ne> and Stats Canada
+    text_fr: |
+      Votre corps. Leur arme. 📸
+
+      La violence numérique ne s'arrête pas aux mots. Elle fait du corps des femmes une arme.
+      Aujourd'hui, nous parlons des abus basés sur l'image : partage non consensuel d'images intimes, hypertrucages (deepfakes), etc.
+
+      📊 La réalité mondiale :
+
+      - 90 % des victimes sont des femmes
+      - Dans certains cas, l'agresseur est un ex-partenaire
+      - 2 % des jeunes adultes au Canada ont déclaré que quelqu'un avait publié ou menacé de publier des images intimes sans consentement
+
+      Et voici le plus cruel : la société blâme encore les victimes.
+      ❌ « Pourquoi as-tu pris ces photos ? »
+      ❌ « Tu aurais dû t'en douter. »
+      ❌ « Tu t'attendais à quoi ? »
+      NON.
+
+      Consentir à créer ≠ consentir à partager. La confiance ne devrait jamais devenir une arme.
+
+      Ce qui doit changer :
+      ✅ Lois : criminaliser partout le partage non consensuel d'images (ce n'est pas encore illégal dans tous les pays et territoires)
+      ✅ Technologie : les plateformes doivent utiliser la reconnaissance d'images pour empêcher les republications
+      ✅ Société : arrêter de blâmer les victimes. Commencer à tenir les agresseurs responsables
+      ✅ Soutien : financer des services de retrait et des ressources en santé mentale pour les survivantes
+
+      Statistiques de <https://lnkd.in/eeWzx3Ne> et de Statistique Canada
   - src: /assets/img/work/bubble-06.webp
     alt: "Deepfakes, deep wounds"
     caption: Day 6
@@ -198,6 +302,34 @@ gallery:
       - Support survivors without blaming them
 
       Stats from: <https://lnkd.in/eXWnyxnz> & <https://lnkd.in/e65EsEvE>
+    text_fr: |
+      Imaginez
+      Vous vous réveillez.
+      Votre téléphone explose de notifications.
+      Des amis, des collègues et des inconnus vous envoient un lien.
+      C'est votre visage. Mais ce n'est pas votre corps.
+      Vous n'avez jamais fait cette vidéo. Vous ne l'avez jamais autorisée. Mais elle existe. Elle circule.
+      Et vous ne pouvez rien y faire.
+      Bienvenue dans l'enfer des deepfakes.
+
+      Ce n'est plus de la science-fiction ni un épisode de Black Mirror. 🤖 La nouvelle arme de la violence numérique :
+
+      - Un sondage mondial a révélé que 38 % des femmes ont personnellement vécu de la violence en ligne.
+      - Le nombre total de vidéos deepfake en ligne en 2023 était de 550 % supérieur à celui de 2019.
+      - Et voici le pire : il suffit de 3 secondes d'audio pour créer un clone vocal pratiquement identique à l'original.
+
+      Une photo de profil. Une vidéo publique. Un extrait audio. Il n'en faut pas plus pour détruire une réputation, ruiner une carrière et traumatiser une vie.
+
+      La technologie n'est pas neutre. Elle amplifie la violence qui existe déjà.
+
+      💬 Que peut-on faire ?
+
+      - Exiger des lois qui criminalisent les deepfakes non consensuels
+      - Tenir responsables les plateformes qui hébergent ce contenu
+      - Développer des outils de détection accessibles
+      - Soutenir les survivantes sans les blâmer
+
+      Statistiques de : <https://lnkd.in/eXWnyxnz> et <https://lnkd.in/e65EsEvE>
   - src: /assets/img/work/bubble-07.webp
     alt: "Smart tech, unsafe women"
     caption: Day 7
@@ -235,6 +367,40 @@ gallery:
       → Strange notifications or changed settings
       → Someone has installed “security apps” on your phone
       → Check whether your “unknown sources” security setting is enabled. If so, this could be a sign that unwanted software was installed by a third party.
+    text_fr: |
+      Vous rentrez chez vous et vous ne vous sentez plus en sécurité dans votre propre maison.
+      Les serrures changent sans que vous y touchiez.
+      Le thermostat refuse de vous obéir.
+      Des caméras vous surveillent.
+      Quelqu'un, quelque part, sait exactement où vous êtes, à tout moment.
+      Bienvenue dans l'ère de la violence facilitée par la technologie.
+
+      Les appareils connectés (IdO, l'Internet des objets) promettent confort et sécurité. Mais pour des millions de femmes, ils sont devenus des outils de surveillance, de contrôle et de terreur psychologique.
+
+      📊 Quelques données alarmantes :
+
+      - En 2023, 31 031 utilisateurs uniques au total ont été touchés par des logiciels de traque (stalkerware)
+      - 40 % des répondants ont déclaré avoir été traqués ou soupçonner de l'avoir été
+
+      Et ces données ne sont que la pointe de l'iceberg. Beaucoup de victimes ne savent même pas qu'elles sont surveillées.
+
+      📱 Appareils les plus souvent utilisés pour ces abus :
+
+      1. Sonnettes Ring
+      2. Amazon Alexa et Echo
+      3. Google Home Hub
+      4. Nest et thermostats intelligents
+      5. Téléviseurs, prises et serrures intelligents
+      6. Apple Watch et bracelets d'activité
+      7. Caméras de surveillance
+
+      SIGNES QUE VOUS ÊTES SOUS SURVEILLANCE :
+      → Quelqu'un sait des choses qu'il ne devrait pas savoir
+      → La batterie du téléphone se vide rapidement
+      → Les appareils de la maison se comportent bizarrement
+      → Des notifications étranges ou des paramètres modifiés
+      → Quelqu'un a installé des « applications de sécurité » sur votre téléphone
+      → Vérifiez si le paramètre de sécurité « sources inconnues » est activé. Si oui, cela peut être le signe qu'un tiers a installé un logiciel indésirable.
   - src: /assets/img/work/bubble-08.webp
     alt: "Violence knows your identity"
     caption: Day 8
@@ -262,6 +428,30 @@ gallery:
       You deserve to live. To thrive. To be safe, online and offline.
 
       Stats from Statistics Canada \| Statistique Canada : <https://lnkd.in/eyr4JMDq> & <https://lnkd.in/eM2wenHq>
+    text_fr: |
+      La violence numérique ne touche pas toutes les femmes de la même façon.
+
+      📊 Les chiffres révèlent une injustice systémique :
+
+      - Les jeunes adultes LGBTQ2 sont le groupe le plus susceptible d'être victime de cybervictimisation en général, avec un taux de 49 % comparativement à 23 % chez les personnes non LGBTQ2.
+      - Au Canada, les femmes des Premières Nations (46 %) et les femmes métisses (31 %) font partie des groupes les plus à risque de cybervictimisation.
+      - Les femmes en situation de handicap sont nettement plus touchées, avec un taux de cybervictimisation de 39 % chez les jeunes adultes (18 à 29 ans) au Canada.
+      - Au Royaume-Uni, 35 % de tweets abusifs de plus visaient des personnes noires et asiatiques engagées dans la sphère publique
+
+      ⚠️ Pourquoi ces chiffres sont-ils si différents :
+
+      Les agresseurs ciblent plusieurs vulnérabilités :
+      → Moins de protection (la police, la justice et les plateformes les ignorent davantage)
+      → Plus d'impunité (les agresseurs savent qu'ils s'en tireront)
+      → Une déshumanisation systémique (la société leur accorde moins de valeur)
+
+      💪 À chaque femme qui vit à ces intersections :
+      Votre existence n'est pas négociable.
+      Votre humanité n'est pas matière à débat.
+      Votre sécurité n'est pas facultative.
+      Vous méritez de vivre. De vous épanouir. D'être en sécurité, en ligne et hors ligne.
+
+      Statistiques de Statistics Canada \| Statistique Canada : <https://lnkd.in/eyr4JMDq> et <https://lnkd.in/eM2wenHq>
   - src: /assets/img/work/bubble-09.webp
     alt: "The voices we lost"
     caption: Day 9
@@ -306,6 +496,47 @@ gallery:
       Your ideas are needed.
       Your leadership is needed.
       And we will fight to create a world where you can speak without fear.
+    text_fr: |
+      Elle avait une idée brillante.
+      Elle l'a gardée pour elle.
+      Elle voulait lancer son entreprise.
+      Elle a décidé que c'était trop risqué.
+      Elle allait écrire cet article.
+      Elle a choisi un sujet plus « sûr ».
+      Elle pensait se présenter à des élections.
+      Elle a vu ce qui arrive aux autres femmes et a dit non.
+      Voilà le coût invisible de l'autocensure. Ce que nous perdons quand les femmes se taisent 🤐.
+
+      On parle beaucoup de la violence que les femmes subissent en ligne.
+      On parle moins de ce qu'elles ne font pas à cause de cette violence.
+      Les idées qui ne sont pas partagées.
+      Les entreprises qui ne sont pas créées.
+      Les articles qui ne sont pas écrits.
+      Le manque de femmes dirigeantes.
+      Les innovations perdues.
+      Les voix qui se taisent.
+      L'autocensure n'est pas un choix. C'est de la survie.
+
+      📊 Ces statistiques disent tout :
+      Selon un sondage mené en 2017 dans huit pays, 32 % des femmes ayant subi des abus ou du harcèlement en ligne ont cessé de partager leurs opinions sur certains sujets.
+
+      Près du tiers (38 %) des femmes journalistes interrogées ont dit utiliser le retrait comme tactique de survie pour se rendre moins visibles sur les réseaux sociaux
+
+      19 % des femmes journalistes interrogées ont dit avoir évité de couvrir certains sujets, comme les questions de genre, la politique ou les élections, à cause du risque d'être exposées à la violence en ligne.
+
+      Même si nous ne pouvons pas calculer exactement ce que coûte l'autocensure, nous savons que :
+      → Moins de femmes dirigeantes = moins de diversité dans les décisions = performance économique plus faible
+      → Moins de femmes entrepreneures = moins d'innovation = moins de croissance
+      → Moins de femmes en STIM = moins d'avancées technologiques
+      → Moins de femmes journalistes = moins de couverture de certains sujets
+      → Moins de femmes en politique = moins de lois représentatives
+
+      À toutes les femmes qui ont gardé le silence :
+      Votre silence n'était pas de la faiblesse. C'était de la survie dans un système hostile.
+      On a besoin de votre voix.
+      On a besoin de vos idées.
+      On a besoin de votre leadership.
+      Et nous lutterons pour créer un monde où vous pourrez parler sans peur.
   - src: /assets/img/work/bubble-10.webp
     alt: "Swipe for love, land in danger"
     caption: Day 10
@@ -340,6 +571,32 @@ gallery:
       💬 To all the women who have experienced this:
       You are not alone. You did nothing wrong. You deserved better.
       The system failed you. Not the other way around.
+    text_fr: |
+      Vous êtes dans un bar. Quelqu'un vous harcèle. Vous allez voir le barman.
+      Le barman dit : "Merci de nous le signaler. On prend la sécurité au sérieux."
+      Puis il retourne à son travail. L'homme qui vous harcelait ? Toujours au bar. Toujours en train de chercher sa prochaine cible.
+      Vous voyez d'autres femmes s'approcher de lui. Vous voulez les avertir. Mais le barman ne fait rien.
+      Absurde, non ?
+      Pourtant, c'est exactement ce qui se passe sur les dating apps. Chaque jour.
+
+      Il y a bien des cas au quotidien comme [celle-ci](https://www.cbsnews.com/colorado/news/stephen-matthews-sentenced-158-years-drugging-sexually-assaulting-women-met-dating-apps-cardiologist/)
+
+      Les plateformes vous promettent :
+      ✓ "Nous prenons votre sécurité au sérieux"
+      ✓ "Signalez tout comportement inapproprié"
+      ✓ "Nous sommes là pour vous"
+
+      La réalité :
+      ✗ Systèmes de signalement débordés ou non fonctionnels
+      ✗ Réponses qui prennent des semaines, des mois, ou qui ne viennent jamais
+      ✗ Prédateurs qui créent de nouveaux comptes en 2 minutes
+      ✗ Aucune vérification d'antécédents
+      ✗ Bannissements faciles à contourner
+      ✗ Parfois, les victimes sont bannies au lieu des agresseurs
+
+      💬 À toutes les femmes qui ont vécu ça :
+      Vous n'êtes pas seule. Vous n'avez rien fait de mal. Vous méritiez mieux.
+      Le système vous a laissée tomber. Pas l'inverse.
   - src: /assets/img/work/bubble-bystander.webp
     alt: "Bystander or ally?"
     caption: Day 11
@@ -359,6 +616,22 @@ gallery:
       - Prefer quiet support? Delay and reach out after
 
       **That woman being attacked? She'll remember who showed up. And who didn't.**
+    text_fr: |
+      Vous êtes témoin de harcèlement en ligne. Que faites-vous ?
+
+      Quand quelqu'un se noie dans les abus en ligne, vous pouvez être la main qui l'en sort.
+
+      La prochaine fois que vous êtes témoin de harcèlement en ligne : ne vous contentez pas d'avoir de la peine et de continuer à défiler. Ne vous dites pas « quelqu'un d'autre s'en occupera ». Ne supposez pas que ça ne vous regarde pas. Choisissez un D. Utilisez-le.
+
+      Les 5 D vous donnent des options :
+
+      - À l'aise avec la confrontation ? Diriger : intervenez directement
+      - Envie de désamorcer sans danger ? Distraire
+      - Vous avez des contacts ? Déléguer
+      - À l'aise avec la technologie ? Documenter
+      - Vous préférez un soutien discret ? Différer : prenez des nouvelles après
+
+      **Cette femme qu'on attaque ? Elle se souviendra de qui était là. Et de qui n'y était pas.**
   - src: /assets/img/work/bubble-together.webp
     alt: "Together we rise"
     caption: Day 12
@@ -366,27 +639,60 @@ gallery:
       They thought if they broke us one by one, we'd disappear. Instead, we found each other in the cracks. The journalist who was doxxed taught the next one how to disappear from search results. The developer who was harassed built tools so others could protect themselves. The survivor who had no support created the network she needed. The lawyer who couldn't afford help now offers it pro bono. Every wound became wisdom shared. Every battle fought made the path clearer for the next.
 
       To survivors: You don't have to be unbreakable. You need people who help you rebuild. To allies: Ask "What do you need?" then show up. Consistently. Resistance is collective. Always has been.
+    text_fr: |
+      Ils pensaient qu'en nous brisant une par une, ils nous feraient disparaître. Au lieu de cela, nous nous sommes trouvées dans les fissures. La journaliste victime de doxxing a appris à la suivante comment disparaître des résultats de recherche. La développeuse harcelée a créé des outils pour que d'autres puissent se protéger. La survivante qui n'avait aucun soutien a bâti le réseau dont elle avait besoin. L'avocate qui n'avait pas les moyens de se faire aider offre maintenant son aide gratuitement. Chaque blessure est devenue une sagesse partagée. Chaque bataille livrée a rendu le chemin plus clair pour la suivante.
+
+      Aux survivantes : vous n'avez pas à être incassables. Vous avez besoin de gens qui vous aident à vous reconstruire. Aux personnes alliées : demandez « De quoi as-tu besoin ? », puis soyez là. Avec constance. La résistance est collective. Elle l'a toujours été.
   - src: /assets/img/work/bubble-profit.webp
     alt: "Profit over safety"
     caption: Day 13
     text: |
-      <div lang="fr" markdown="1">
+      You're in a bar.
+      Someone is harassing you.
+      You go to the bartender.
+      The bartender says, "Thank you for reporting this. We take security seriously."
+      Then he goes back to work.
+      The man who was harassing you? Still at the bar.
+      Still looking for his next target.
+      You see other women approaching him.
+      You want to warn them. But the bartender does nothing.
+      Absurd, isn't it?
+      Yet this is exactly what happens on dating apps. Every day.
 
+      Here’s one [chilling example](https://www.cbsnews.com/colorado/news/stephen-matthews-sentenced-158-years-drugging-sexually-assaulting-women-met-dating-apps-cardiologist/)
+
+      The platforms promise you:
+      ✓ "We take your safety seriously"
+      ✓ "Report any inappropriate behavior"
+      ✓ "We are here for you"
+
+      The reality:
+      ✗ Overwhelmed or non-functional reporting systems
+      ✗ Responses that take weeks, months, or never come
+      ✗ Predators who create new accounts in 2 minutes
+      ✗ No background checks
+      ✗ Bans that are easy to circumvent
+      ✗ Sometimes victims are banned instead of the abusers
+
+      💬 To all the women who have experienced this:
+      You are not alone. You did nothing wrong. You deserved better.
+      The system failed you. Not the other way around.
+    text_fr: |
       Vous êtes dans un bar. Quelqu'un vous harcèle. Vous allez voir le barman.
-      Le barman dit : "Merci de nous le signaler. On prend la sécurité au sérieux."
-      Puis il retourne à son travail. L'homme qui vous harcelait ? Toujours au bar. Toujours en train de chercher sa prochaine cible.
+      Le barman dit : "Merci de nous le signaler. On prend la sécurité au sérieux."
+      Puis il retourne à son travail. L'homme qui vous harcelait ? Toujours au bar. Toujours en train de chercher sa prochaine cible.
       Vous voyez d'autres femmes s'approcher de lui. Vous voulez les avertir. Mais le barman ne fait rien.
-      Absurde, non ?
+      Absurde, non ?
       Pourtant, c'est exactement ce qui se passe sur les dating apps. Chaque jour.
 
       Il y a bien des cas au quotidien comme [celle-ci](https://www.cbsnews.com/colorado/news/stephen-matthews-sentenced-158-years-drugging-sexually-assaulting-women-met-dating-apps-cardiologist/)
 
-      Les plateformes vous promettent :
+      Les plateformes vous promettent :
       ✓ "Nous prenons votre sécurité au sérieux"
       ✓ "Signalez tout comportement inapproprié"
       ✓ "Nous sommes là pour vous"
 
-      La réalité :
+      La réalité :
       ✗ Systèmes de signalement débordés ou non fonctionnels
       ✗ Réponses qui prennent des semaines, des mois, ou qui ne viennent jamais
       ✗ Prédateurs qui créent de nouveaux comptes en 2 minutes
@@ -394,11 +700,9 @@ gallery:
       ✗ Bannissements faciles à contourner
       ✗ Parfois, les victimes sont bannies au lieu des agresseurs
 
-      💬 À toutes les femmes qui ont vécu ça :
+      💬 À toutes les femmes qui ont vécu ça :
       Vous n'êtes pas seule. Vous n'avez rien fait de mal. Vous méritiez mieux.
       Le système vous a laissée tomber. Pas l'inverse.
-
-      </div>
   - src: /assets/img/work/bubble-laws.webp
     alt: "Laws can save lives"
     caption: Day 14
@@ -441,10 +745,49 @@ gallery:
       - Support systems are funded
 
       **Justice becomes possible**
+    text_fr: |
+      **Elle a appris à se défendre.**
+      Pas seulement avec ses poings. Avec des lois.
+
+      Pendant des années, elle n'avait aucune arme contre la violence numérique.
+
+      - La police la renvoyait : « C'est juste en ligne »
+      - Les tribunaux n'avaient aucun cadre
+      - Les plateformes ignoraient ses signalements
+      - Son agresseur ne subissait aucune conséquence
+
+      **Elle se battait les mains liées.** Puis son pays a adopté une loi. Soudain, elle avait du pouvoir :
+
+      - Le cyberharcèlement est devenu un crime
+      - Les plateformes avaient 24 heures pour retirer le contenu
+      - Les tribunaux pouvaient émettre des ordonnances d'éloignement numériques
+      - Elle pouvait poursuivre son agresseur en justice
+
+      **Ce qui se passe sans lois :**
+
+      - Les plateformes ignorent les signalements
+      - La police rejette les plaintes
+      - Les tribunaux n'ont aucun cadre
+      - Les agresseurs ne subissent aucune conséquence
+      - Les victimes sont blâmées et ignorées
+      - Le contenu reste en ligne pour toujours
+
+      **L'impunité devient la norme.**
+
+      **Ce qui change avec des lois complètes :**
+
+      - Des poursuites criminelles sont possibles
+      - La responsabilité des plateformes peut être imposée
+      - Les victimes ont un statut juridique
+      - Les tribunaux peuvent émettre des ordonnances d'éloignement numériques
+      - Le retrait du contenu devient obligatoire
+      - Les systèmes de soutien sont financés
+
+      **La justice devient possible**
 description_fr: |
   ![Une femme porte un enfant endormi sur son dos, en noir et blanc](/assets/img/work/activism-cover.webp)
 
-  La violence basée sur le genre et le féminisme sont des causes qui me tiennent profondément à cœur. Ma passion pour ces enjeux est née quand j’ai découvert le concept de patriarcat lors d’une conversation avec mon père. J’avais dit à mes parents que je voulais commencer à me raser les mains et les pieds, parce que je les trouvais trop poilus pour une fille. Mon père m’a expliqué avec douceur que les normes de la société, celles que je voyais à la télé, influençaient le regard que je portais sur moi-même. Il m’a donné le courage de définir mes propres critères de beauté, en me rappelant que les écrans excluaient souvent les personnes comme moi. Ce moment a semé les premières graines d’une prise de conscience. Au secondaire, mon cours de littérature m’a fait découvrir l’histoire des sœurs Mirabal, les « Mariposas », qui se sont dressées contre l’oppression et la tyrannie en République dominicaine. Leur bravoure a eu en moi un écho profond et a éveillé mon intérêt pour l’activisme. Je ne pouvais m’empêcher de réfléchir à la façon dont les injustices systémiques persistent aujourd’hui sous différentes formes.
+  La violence basée sur le genre et le féminisme sont des causes qui me tiennent profondément à cœur. Ma passion pour ces enjeux est née quand j’ai découvert le concept de patriarcat lors d’une conversation avec mon père. J’avais dit à mes parents que je voulais commencer à me raser les mains et les pieds, parce que je les trouvais trop poilus pour une fille. Mon père m’a expliqué avec douceur que les normes de la société, celles que je voyais à la télé, influençaient le regard que je portais sur moi-même. Il m’a donné le courage de définir mes propres critères de beauté, en me rappelant que les écrans excluaient souvent les personnes comme moi. Ce moment a semé les premières graines d’une prise de conscience. Au secondaire, mon cours de littérature m’a fait découvrir l’histoire des sœurs Mirabal, les « Mariposas », qui se sont dressées contre l’oppression et la tyrannie en République dominicaine. Leur bravoure a eu en moi un écho profond et a éveillé mon intérêt pour l’activisme. Je ne pouvais m’empêcher de réfléchir à la façon dont les injustices systémiques persistent aujourd’hui sous différentes formes.
 
   J’ai commencé à lire davantage sur le féminisme, l’activisme et les réalités de la violence basée sur le genre. Ces moments, ces conversations et ces histoires ont façonné mon féminisme d’aujourd’hui et nourrissent mon engagement à créer du changement.
 
