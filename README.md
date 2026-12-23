@@ -27,7 +27,7 @@ Clique sur « Commit changes ». Le texte apparaît après la reconstruction du 
 
 ## Ajouter un projet
 
-Copie `_work/_modele-adobe-portfolio.md` et suis les étapes écrites dedans.
+Copie `_work/_modele-adobe-portfolio.md` et suis les étapes écrites dedans. Les lignes qui finissent par `_fr` (`title_fr`, `summary_fr`, `description_fr`) sont la version française du projet.
 
 ## Ajouter un design
 

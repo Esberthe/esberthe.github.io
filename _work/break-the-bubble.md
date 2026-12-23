@@ -1,8 +1,10 @@
 ---
 title: 16 days of activism
+title_fr: "16 jours d’activisme"
 order: 1
 color: "#fb5a0b"
 summary: Break the Bubble, a campaign imagined for the 16 Days of Activism Against Gender-Based Violence. Currently working on it.
+summary_fr: "Break the Bubble, une campagne imaginée pour les 16 jours d’activisme contre la violence basée sur le genre. Projet en cours."
 image: /assets/img/work/bubble-intro.webp
 image_alt: "Break the Bubble poster: 16 days, 16 myths, 16 truths"
 in_order: true          
@@ -439,6 +441,16 @@ gallery:
       - Support systems are funded
 
       **Justice becomes possible**
+description_fr: |
+  ![Une femme porte un enfant endormi sur son dos, en noir et blanc](/assets/img/work/activism-cover.webp)
+
+  La violence basée sur le genre et le féminisme sont des causes qui me tiennent profondément à cœur. Ma passion pour ces enjeux est née quand j’ai découvert le concept de patriarcat lors d’une conversation avec mon père. J’avais dit à mes parents que je voulais commencer à me raser les mains et les pieds, parce que je les trouvais trop poilus pour une fille. Mon père m’a expliqué avec douceur que les normes de la société, celles que je voyais à la télé, influençaient le regard que je portais sur moi-même. Il m’a donné le courage de définir mes propres critères de beauté, en me rappelant que les écrans excluaient souvent les personnes comme moi. Ce moment a semé les premières graines d’une prise de conscience. Au secondaire, mon cours de littérature m’a fait découvrir l’histoire des sœurs Mirabal, les « Mariposas », qui se sont dressées contre l’oppression et la tyrannie en République dominicaine. Leur bravoure a eu en moi un écho profond et a éveillé mon intérêt pour l’activisme. Je ne pouvais m’empêcher de réfléchir à la façon dont les injustices systémiques persistent aujourd’hui sous différentes formes.
+
+  J’ai commencé à lire davantage sur le féminisme, l’activisme et les réalités de la violence basée sur le genre. Ces moments, ces conversations et ces histoires ont façonné mon féminisme d’aujourd’hui et nourrissent mon engagement à créer du changement.
+
+  De ce parcours est née l’idée de Break the Bubble, une campagne de sensibilisation pour les 16 jours d’activisme contre la violence basée sur le genre. Même fictive, elle traduit ma vision d’une initiative forte, qui pousse à réfléchir.
+
+  **Publication de lancement de la campagne.** Chaque jour pendant 16 jours, nous ferons éclater un mythe sur la violence basée sur le genre. Parce que la violence n’est pas toujours visible. Parce que les victimes ne sont pas coupables. Parce que nous avons tous un rôle à jouer.
 ---
 ![A woman carrying a sleeping child on her back, in black and white](/assets/img/work/activism-cover.webp)
 

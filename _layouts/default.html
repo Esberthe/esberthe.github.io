@@ -15,7 +15,7 @@
 {% feed_meta %}
 {% if jekyll.environment == 'production' and site.google_analytics %}{% include analytics.html %}{% endif %}
 </head>
-<body class="{{ page.body_class }}">
+<body class="{% if page.url == '/' or page.url contains '/work/' %}bilingual{% endif %}">
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <a class="name" href="{{ '/' | relative_url }}">Esberthe Elisée</a>

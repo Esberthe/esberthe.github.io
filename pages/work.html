@@ -5,13 +5,13 @@ permalink: /work/
 summary: Campaigns, websites, tests and designs by Esberthe Elisée.
 ---
 <section class="index">
-  <h1>Work</h1>
+  <h1>{% include t.html en="Work" fr="Projets" %}</h1>
   {% assign works = site.work | sort: 'order' %}
   <ul class="works">
   {% for w in works %}
     <li style="--c: {{ w.color | default: '#c3b0e0' }}"><a href="{{ w.url | relative_url }}">
       <span class="pic">{% if w.image %}<img src="{{ w.image | relative_url }}" alt="{{ w.image_alt | escape }}">{% endif %}</span>
-      <span class="what"><strong>{{ w.title }}</strong>{{ w.summary }}</span>
+      <span class="what"><strong>{% include two.html en=w.title fr=w.title_fr %}</strong>{% include two.html en=w.summary fr=w.summary_fr %}</span>
     </a></li>
   {% endfor %}
   </ul>

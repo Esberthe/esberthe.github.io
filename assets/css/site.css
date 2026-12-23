@@ -187,8 +187,9 @@ cite{font-size:17px;font-style:normal;font-weight:500}
 /* Français / English */
 .l-fr,[data-ui=fr] .l-en{display:none}
 [data-ui=fr] .l-fr{display:inline}
+[data-ui=fr] div.l-fr{display:block}
 .lang-switch{display:none;gap:4px}
-.home .lang-switch{display:flex}
+.bilingual .lang-switch{display:flex}
 .lang-switch button{font:500 16px/1 Figtree,system-ui,sans-serif;color:inherit;background:none;border:1.5px solid transparent;border-radius:3px;min-width:44px;min-height:40px;padding:0 8px;cursor:pointer}
 .lang-switch button:hover{border-color:var(--ink)}
 .lang-switch [aria-pressed=true]{background:var(--ink);color:#fff}
