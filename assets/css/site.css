@@ -58,6 +58,10 @@ strong{font-weight:700}
   @keyframes drift{from{transform:translateY(-5px)}to{transform:translateY(7px)}}
 }
 
+.simple{background:var(--pink) url(../img/hero/paper.jpg) 0 0/291px;padding:clamp(40px,7vw,110px) var(--gut)}
+.simple img{width:min(620px,100%)}
+.simple p{max-width:28em;margin:0;font-size:clamp(20px,2vw,27px);line-height:1.4;font-weight:400}
+
 /* Campagne */
 .bubble{background:var(--orange);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(24px,4vw,64px);align-items:center;padding:clamp(44px,6vw,90px) 0 clamp(44px,6vw,90px) var(--gut)}
 .bubble p{max-width:34em;font-weight:400}

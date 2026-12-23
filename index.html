@@ -3,6 +3,7 @@ layout: default
 body_class: home
 ---
 {% assign i = '/assets/img/hero/' | relative_url %}
+{% if site.show_poster %}
 <section class="hero">
   <div class="stage">
     <h1><img class="h-always" src="{{ i }}always.webp" alt="Always"> <img class="h-unf" src="{{ i }}unforgettable.webp" alt="Unforgettable"></h1>
@@ -22,6 +23,12 @@ body_class: home
     <img class="portrait" src="{{ i }}portrait.webp" alt="Portrait of Esberthe Elisée, smiling, in a lilac cardigan">
   </div>
 </section>
+{% else %}
+<section class="simple">
+  <h1><img src="{{ i }}signature.webp" alt="Esberthe Elisée" width="1109" height="168"></h1>
+  <p>Websites, campaigns and social media content. Poems and stories in French, Kreyòl and English.</p>
+</section>
+{% endif %}
 
 {% assign w = '/assets/img/work/' | relative_url %}
 <section class="bubble">
