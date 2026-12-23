@@ -50,6 +50,20 @@ Copie `_work/_modele-adobe-portfolio.md` et suis les étapes écrites dedans.
   - { src: /assets/img/work/bubble-2026-02.jpg, alt: "Titre de l'affiche", caption: Day 2 }
 ```
 
+## Changer un texte de l'accueil
+
+L'accueil est en français et en anglais. Chaque texte est dans `index.html` (et `_includes/contact.html` pour le bas de page), sous cette forme :
+
+```
+{% include t.html en="See the campaign" fr="Voir la campagne" %}
+```
+
+Change les deux versions. N'utilise pas de guillemets droits `"` à l'intérieur du texte.
+
+## Ajouter le texte d'une affiche
+
+Dans `_work/break-the-bubble.md`, sous l'affiche, ajoute `text: |` puis ton texte, avec six espaces au début de chaque ligne (regarde Day 1 comme modèle). Il apparaît sous « Read the text ».
+
 ## Voir le site sur son ordinateur
 
 ```

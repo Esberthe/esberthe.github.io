@@ -10,6 +10,7 @@
 <meta property="og:description" content="{{ desc | strip_html | escape }}">
 <meta property="og:image" content="{{ page.image | default: '/assets/img/work/contact.webp' | absolute_url }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
+{% include ui-lang.html %}
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 {% feed_meta %}
 {% if jekyll.environment == 'production' and site.google_analytics %}{% include analytics.html %}{% endif %}
@@ -18,10 +19,14 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <a class="name" href="{{ '/' | relative_url }}">Esberthe Elisée</a>
+  <div class="lang-switch" role="group" aria-label="Language / Langue">
+    <button type="button" data-ui="fr" lang="fr" aria-label="Français">FR</button>
+    <button type="button" data-ui="en" lang="en" aria-label="English">EN</button>
+  </div>
   <nav aria-label="Main">
-    <a href="{{ '/work/' | relative_url }}"{% if page.url contains '/work/' %} aria-current="page"{% endif %}>Work</a>
+    <a href="{{ '/work/' | relative_url }}"{% if page.url contains '/work/' %} aria-current="page"{% endif %}>{% include t.html en="Work" fr="Projets" %}</a>
     <a href="{{ '/writing/' | relative_url }}"{% if page.url contains '/writing/' %} aria-current="page"{% endif %}>Esberthe’s thoughts</a>
-    <a href="{{ '/about/' | relative_url }}"{% if page.url contains '/about/' %} aria-current="page"{% endif %}>About</a>
+    <a href="{{ '/about/' | relative_url }}"{% if page.url contains '/about/' %} aria-current="page"{% endif %}>{% include t.html en="About" fr="À propos" %}</a>
     <a href="{{ '/#contact' | relative_url }}">Contact</a>
   </nav>
 </header>

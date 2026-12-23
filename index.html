@@ -26,16 +26,16 @@ body_class: home
 {% else %}
 <section class="simple">
   <h1><img src="{{ i }}signature.webp" alt="Esberthe Elisée" width="1109" height="168"></h1>
-  <p>Websites, campaigns and social media content. Poems and stories in French, Kreyòl and English.</p>
+  <p>{% include t.html en="Websites, campaigns and social media content. Poems and stories in French, Kreyòl and English." fr="Sites web, campagnes et contenu pour les réseaux sociaux. Poèmes et histoires en français, en kreyòl et en anglais." %}</p>
 </section>
 {% endif %}
 
 {% assign w = '/assets/img/work/' | relative_url %}
 <section class="bubble">
   <div class="intro">
-    <h2>16 days of activism</h2>
-    <p>I imagined Break the Bubble, a campaign designed to raise awareness during the 16 Days of Activism Against Gender-Based Violence. Though fictional, it captures my vision of what a powerful, thought-provoking initiative could look like.</p>
-    <a class="btn" href="{{ '/work/break-the-bubble/' | relative_url }}">See the campaign</a>
+    <h2>{% include t.html en="16 days of activism" fr="16 jours d’activisme" %}</h2>
+    <p>{% include t.html en="I imagined Break the Bubble, a campaign designed to raise awareness during the 16 Days of Activism Against Gender-Based Violence. Though fictional, it captures my vision of what a powerful, thought-provoking initiative could look like." fr="J’ai imaginé Break the Bubble, une campagne de sensibilisation pour les 16 jours d’activisme contre la violence basée sur le genre. Même fictive, elle traduit ma vision d’une initiative forte, qui pousse à réfléchir." %}</p>
+    <a class="btn" href="{{ '/work/break-the-bubble/' | relative_url }}">{% include t.html en="See the campaign" fr="Voir la campagne" %}</a>
   </div>
   <div class="strip" tabindex="0" role="group" aria-label="Campaign posters">
     <img src="{{ w }}bubble-intro.webp" alt="Break the Bubble: 16 days, 16 myths, 16 truths" width="1024" height="1024">
@@ -50,25 +50,25 @@ body_class: home
 <section class="pair">
   <a href="{{ '/work/leadership/' | relative_url }}">
     <img src="{{ w }}student-handbook.webp" alt="Poster for the free AéTSA student handbook" loading="lazy">
-    <h2>Leadership experience</h2>
-    <p>Website and marketing for the Telfer Students’ Association (AéTSA).</p>
+    <h2>{% include t.html en="Leadership experience" fr="Expérience en leadership" %}</h2>
+    <p>{% include t.html en="Website and marketing for the Telfer Students’ Association (AéTSA)." fr="Site web et marketing pour l’Association étudiante de Telfer (AéTSA)." %}</p>
   </a>
   <a href="{{ '/work/amas-kitchen/' | relative_url }}">
     <img src="{{ w }}amas-kitchen.webp" alt="Glazed chicken wings in a black pan" loading="lazy">
-    <h2>Blog and Website Designing</h2>
-    <p>Ama’s Kitchen, where every recipe tells a story.</p>
+    <h2>{% include t.html en="Blog and Website Designing" fr="Création de blogue et de site web" %}</h2>
+    <p>{% include t.html en="Ama’s Kitchen, where every recipe tells a story." fr="Ama’s Kitchen, où chaque recette raconte une histoire." %}</p>
   </a>
   <a href="{{ '/work/ab-testing/' | relative_url }}">
     <img src="{{ w }}food-bank-a.webp" alt="French Ottawa Food Bank poster with a child hugging a teddy bear" loading="lazy">
-    <h2>A/B Testing</h2>
-    <p>Two posters for the Ottawa Food Bank. Which one would work best?</p>
+    <h2>{% include t.html en="A/B Testing" fr="Test A/B" %}</h2>
+    <p>{% include t.html en="Two posters for the Ottawa Food Bank. Which one would work best?" fr="Deux affiches pour la Banque d’alimentation d’Ottawa. Laquelle marcherait le mieux ?" %}</p>
   </a>
 </section>
 
 <section class="writing">
   <div>
     <h2>Esberthe’s thoughts</h2>
-    <p>Poems and stories I’ve been writing since my teenage years, in the three languages I speak: French, Kreyòl and English.</p>
+    <p>{% include t.html en="Poems and stories I’ve been writing since my teenage years, in the three languages I speak: French, Kreyòl and English." fr="Des poèmes et des histoires que j’écris depuis mon adolescence, dans les trois langues que je parle : le français, le kreyòl et l’anglais." %}</p>
     <blockquote lang="en">
       <p>Baby girl, I’m begging you<br>Slowdown and take a deep breath<br>Life is not a race<br>The first place won’t get an award</p>
       <cite><a href="{{ '/writing/slowdown/' | relative_url }}">Slowdown</a></cite>
@@ -77,7 +77,7 @@ body_class: home
   <div>
     {% assign latest = site.posts | slice: 0, 7 %}
     {% include writing-list.html posts=latest %}
-    <a class="btn" href="{{ '/writing/' | relative_url }}">Read all {{ site.posts | size }} texts</a>
+    <a class="btn" href="{{ '/writing/' | relative_url }}"><span class="l-en" lang="en">Read all {{ site.posts | size }} texts</span><span class="l-fr" lang="fr">Lire les {{ site.posts | size }} textes</span></a>
   </div>
 </section>
 
@@ -87,7 +87,7 @@ body_class: home
     {% assign d = site.work | where: 'slug', 'designs' | first %}
     {% for g in d.gallery limit: 10 %}<img src="{{ g.src | relative_url }}" alt="{{ g.alt | escape }}" loading="lazy">{% endfor %}
   </a>
-  <a class="btn" href="{{ '/work/designs/' | relative_url }}">See all designs</a>
+  <a class="btn" href="{{ '/work/designs/' | relative_url }}">{% include t.html en="See all designs" fr="Voir tous les designs" %}</a>
 </section>
 
 {% include contact.html %}

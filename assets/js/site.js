@@ -8,3 +8,15 @@ document.querySelectorAll('.filters button').forEach((b) => {
     });
   });
 });
+
+// Français / English : le choix est gardé pour la prochaine visite
+const switches = document.querySelectorAll('.lang-switch button');
+const setUi = (l) => {
+  document.documentElement.dataset.ui = l;
+  switches.forEach((b) => b.setAttribute('aria-pressed', b.dataset.ui === l));
+};
+setUi(document.documentElement.dataset.ui || 'en');
+switches.forEach((b) => b.addEventListener('click', () => {
+  setUi(b.dataset.ui);
+  try { localStorage.setItem('ui', b.dataset.ui); } catch (e) { /* stockage indisponible */ }
+}));
