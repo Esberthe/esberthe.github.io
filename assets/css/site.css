@@ -142,13 +142,18 @@ cite{font-size:17px;font-style:normal;font-weight:500}
 .next small{display:block;font-size:15px;font-weight:500}
 .post .next{justify-content:space-between}
 
-.about>img{width:100%;max-height:60vh;object-fit:cover;object-position:50% 30%}
+.banner{margin:0}
+.banner img{width:100%;max-height:62vh;object-fit:cover;object-position:50% 30%}
+.thoughts{padding-top:clamp(24px,3vw,44px)}
+.about .face{background:var(--pink) url(../img/hero/paper.jpg) 0 0/291px;padding:20px var(--gut) 0}
+.about .face img{width:min(560px,100%);margin:auto}
 .about .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,90px);padding:clamp(36px,6vw,84px) var(--gut)}
 .about h1,.about h2{font-size:clamp(36px,4.6vw,60px)}
 
 @media (max-width:760px){
   body{font-size:17px}
-  .top nav a{padding-top:2px}
+  .top nav{gap:clamp(10px,3.6vw,18px)}
+  .top nav a{padding-top:2px;font-size:16px;white-space:nowrap}
   .stage{aspect-ratio:390/690;width:100%;min-width:0}
   .h-always{--x:4;--y:2;--w:55}
   .h-unf{--x:4;--y:9;--w:92}

@@ -1,4 +1,4 @@
-// Filtre par langue sur la page Writing
+// Filtre par langue sur la page Esberthe’s thoughts
 document.querySelectorAll('.filters button').forEach((b) => {
   b.addEventListener('click', () => {
     const group = b.closest('.filters');
