@@ -394,7 +394,7 @@ gallery:
 
       💬 À toutes les femmes qui ont vécu ça :
       Vous n'êtes pas seule. Vous n'avez rien fait de mal. Vous méritiez mieux.
-      Le système vous a échouée. Pas l'inverse.
+      Le système vous a laissée tomber. Pas l'inverse.
 
       </div>
   - src: /assets/img/work/bubble-laws.webp
