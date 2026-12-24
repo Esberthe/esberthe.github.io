@@ -541,62 +541,87 @@ gallery:
     alt: "Swipe for love, land in danger"
     caption: Day 10
     text: |
-      You're in a bar.
-      Someone is harassing you.
-      You go to the bartender.
-      The bartender says, "Thank you for reporting this. We take security seriously."
-      Then he goes back to work.
-      The man who was harassing you? Still at the bar.
-      Still looking for his next target.
-      You see other women approaching him.
-      You want to warn them. But the bartender does nothing.
-      Absurd, isn't it?
-      Yet this is exactly what happens on dating apps. Every day.
+      She matched with him on Hinge.
+      His profile looked perfect: Dr. Stephen Matthews, a cardiologist in Denver.
 
-      Here’s one chilling example: <https://lnkd.in/e5tQhpWb>
+      In September 2020, she reported him to Hinge.
+      In January 2021, he was back on the app. She reported him a second time.
+      Hinge told her he was permanently banned.
 
-      The platforms promise you:
-      ✓ "We take your safety seriously"
-      ✓ "Report any inappropriate behavior"
-      ✓ "We are here for you"
+      About two years later, his profile was there again. Same name. Same photos. Same phone number.
 
-      The reality:
-      ✗ Overwhelmed or non-functional reporting systems
-      ✗ Responses that take weeks, months, or never come
-      ✗ Predators who create new accounts in 2 minutes
-      ✗ No background checks
-      ✗ Bans that are easy to circumvent
-      ✗ Sometimes victims are banned instead of the abusers
+      **She wasn't the only one.**
+      Between 2019 and 2023: at least 10 women.
+      Same story. Same man. A date, a drink, then a blackout.
+      Other women had reported him. He kept swiping.
 
-      💬 To all the women who have experienced this:
-      You are not alone. You did nothing wrong. You deserved better.
-      The system failed you. Not the other way around.
+      **October 2024: 158 years to life in prison.**
+      Justice, at last.
+
+      But the investigation by The Markup, copublished with The Guardian and The 19th, revealed the truth:
+      → Match Group had received a first report as early as September 2020
+      → His profile was even promoted as a "Standout" in 2022
+      → Only his arrest got him off the apps
+
+      💔 Let's be clear about what happened.
+      This is NOT a story about one isolated monster. This IS a story about a system that failed.
+      The victims did everything right. It was the platform that had to act.
+
+      Match Group (owner of Hinge, Tinder, Match, Plenty of Fish, OkCupid):
+      → Controls half of the world's online dating market
+      → Valued at $8.5 billion
+
+      📊 This is not isolated (United States, 2022):
+      → 48% of people who have used a dating app experienced at least one unwanted behaviour there
+      → 56% of women under 50 who have used them received unsolicited sexual content
+      → 57% of women say these apps are not safe
+
+      Six women are now suing Match Group. In December 2026, a Denver judge refused to dismiss their lawsuit.
+
+      📚 Sources: [The Markup](https://themarkup.org/investigations/2025/02/13/dating-app-tinder-hinge-cover-up), [The 19th](https://19thnews.org/2025/02/dating-app-sexual-assault-rape/), [CBS News](https://www.cbsnews.com/amp/colorado/news/stephen-matthews-hinge-lawsuit-rape-denver), [Pew Research Center](https://www.pewresearch.org/wp-content/uploads/sites/20/2023/01/PI_2023.02.02_Onilne-Dating_FINAL.pdf), [Law Commentary](https://www.lawcommentary.com/articles/tinder-hinge-match-serial-rapist-lawsuit)
+
+      Help (United States): RAINN 1-800-656-4673
     text_fr: |
-      Vous êtes dans un bar. Quelqu'un vous harcèle. Vous allez voir le barman.
-      Le barman dit : "Merci de nous le signaler. On prend la sécurité au sérieux."
-      Puis il retourne à son travail. L'homme qui vous harcelait ? Toujours au bar. Toujours en train de chercher sa prochaine cible.
-      Vous voyez d'autres femmes s'approcher de lui. Vous voulez les avertir. Mais le barman ne fait rien.
-      Absurde, non ?
-      Pourtant, c'est exactement ce qui se passe sur les dating apps. Chaque jour.
+      Elle a matché avec lui sur Hinge.
+      Son profil semblait parfait : Dr Stephen Matthews, cardiologue à Denver.
 
-      Il y a bien des cas au quotidien comme [celle-ci](https://www.cbsnews.com/colorado/news/stephen-matthews-sentenced-158-years-drugging-sexually-assaulting-women-met-dating-apps-cardiologist/)
+      En septembre 2020, elle l'a signalé à Hinge.
+      En janvier 2021, il était de retour sur l'app. Elle l'a signalé une deuxième fois.
+      Hinge lui a répondu qu'il était banni définitivement.
 
-      Les plateformes vous promettent :
-      ✓ "Nous prenons votre sécurité au sérieux"
-      ✓ "Signalez tout comportement inapproprié"
-      ✓ "Nous sommes là pour vous"
+      Environ deux ans plus tard, son profil était encore là. Même nom. Mêmes photos. Même numéro de téléphone.
 
-      La réalité :
-      ✗ Systèmes de signalement débordés ou non fonctionnels
-      ✗ Réponses qui prennent des semaines, des mois, ou qui ne viennent jamais
-      ✗ Prédateurs qui créent de nouveaux comptes en 2 minutes
-      ✗ Aucune vérification d'antécédents
-      ✗ Bannissements faciles à contourner
-      ✗ Parfois, les victimes sont bannies au lieu des agresseurs
+      **Elle n'était pas la seule.**
+      Entre 2019 et 2023 : au moins 10 femmes.
+      Même histoire. Même homme. Un rendez-vous, un verre, puis un trou noir.
+      D'autres femmes l'avaient signalé. Il continuait à swiper.
 
-      💬 À toutes les femmes qui ont vécu ça :
-      Vous n'êtes pas seule. Vous n'avez rien fait de mal. Vous méritiez mieux.
-      Le système vous a laissée tomber. Pas l'inverse.
+      **Octobre 2024 : de 158 ans de prison à la perpétuité.**
+      Justice, enfin.
+
+      Mais l'enquête de The Markup, publiée avec The Guardian et The 19th, a révélé la vérité :
+      → Match Group avait reçu un premier signalement dès septembre 2020
+      → Son profil a même été mis en avant comme « Standout » en 2022
+      → Seule son arrestation l'a retiré des apps
+
+      💔 Comprenons bien ce qui s'est passé.
+      CE N'EST PAS une histoire sur un monstre isolé. C'EST une histoire sur un système qui a échoué.
+      Les victimes ont tout fait correctement. C'est la plateforme qui devait agir.
+
+      Match Group (propriétaire de Hinge, Tinder, Match, Plenty of Fish, OkCupid) :
+      → Contrôle la moitié du marché mondial des rencontres en ligne
+      → 8,5 milliards de dollars de valeur
+
+      📊 Ce n'est pas isolé (États-Unis, 2022) :
+      → 48 % des personnes qui ont utilisé une dating app y ont vécu au moins un comportement non désiré
+      → 56 % des utilisatrices de moins de 50 ans ont reçu du contenu sexuel non sollicité
+      → 57 % des femmes disent que ces apps ne sont pas sûres
+
+      Six femmes poursuivent maintenant Match Group. En décembre 2026, un juge de Denver a refusé de rejeter leur poursuite.
+
+      📚 Sources : [The Markup](https://themarkup.org/investigations/2025/02/13/dating-app-tinder-hinge-cover-up), [The 19th](https://19thnews.org/2025/02/dating-app-sexual-assault-rape/), [CBS News](https://www.cbsnews.com/amp/colorado/news/stephen-matthews-hinge-lawsuit-rape-denver), [Pew Research Center](https://www.pewresearch.org/wp-content/uploads/sites/20/2023/01/PI_2023.02.02_Onilne-Dating_FINAL.pdf), [Law Commentary](https://www.lawcommentary.com/articles/tinder-hinge-match-serial-rapist-lawsuit)
+
+      Aide (États-Unis) : RAINN 1-800-656-4673
   - src: /assets/img/work/bubble-bystander.webp
     alt: "Bystander or ally?"
     caption: Day 11
