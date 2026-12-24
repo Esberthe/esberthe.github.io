@@ -375,12 +375,14 @@ gallery:
       7. CCTV cameras
 
       SIGNS THAT YOU ARE BEING WATCHED:
-      → Someone knows things they shouldn't know
-      → Phone battery draining quickly
-      → Home devices acting strangely
-      → Strange notifications or changed settings
-      → Someone has installed “security apps” on your phone
-      → Check whether your “unknown sources” security setting is enabled. If so, this could be a sign that unwanted software was installed by a third party.
+
+      - Someone knows things they shouldn't know
+      - Phone battery draining quickly
+      - Home devices acting strangely
+      - Strange notifications or changed settings
+      - Someone has installed “security apps” on your phone
+      - Check whether your “unknown sources” security setting is enabled. If so, this could be a sign that unwanted software was installed by a third party.
+
     text_fr: |
       Vous rentrez chez vous et vous ne vous sentez plus en sécurité dans votre propre maison.
       Les serrures changent sans que vous y touchiez.
@@ -409,12 +411,14 @@ gallery:
       7. Caméras de surveillance
 
       SIGNES QUE VOUS ÊTES SOUS SURVEILLANCE :
-      → Quelqu'un sait des choses qu'il ne devrait pas savoir
-      → La batterie du téléphone se vide rapidement
-      → Les appareils de la maison se comportent bizarrement
-      → Des notifications étranges ou des paramètres modifiés
-      → Quelqu'un a installé des « applications de sécurité » sur votre téléphone
-      → Vérifiez si le paramètre de sécurité « sources inconnues » est activé. Si oui, cela peut être le signe qu'un tiers a installé un logiciel indésirable.
+
+      - Quelqu'un sait des choses qu'il ne devrait pas savoir
+      - La batterie du téléphone se vide rapidement
+      - Les appareils de la maison se comportent bizarrement
+      - Des notifications étranges ou des paramètres modifiés
+      - Quelqu'un a installé des « applications de sécurité » sur votre téléphone
+      - Vérifiez si le paramètre de sécurité « sources inconnues » est activé. Si oui, cela peut être le signe qu'un tiers a installé un logiciel indésirable.
+
   - src: /assets/img/work/bubble-08.webp
     alt: "Violence knows your identity"
     caption: Day 8
@@ -431,9 +435,10 @@ gallery:
       Why are these numbers so different:
 
       Abusers target multiple vulnerabilities:
-      → Less protection (police, justice, platforms ignore them more)
-      → More impunity (abusers know they'll get away with it)
-      → Systemic dehumanization (society values them less)
+
+      - Less protection (police, justice, platforms ignore them more)
+      - More impunity (abusers know they'll get away with it)
+      - Systemic dehumanization (society values them less)
 
       To every woman living at these intersections:
       Your existence is not negotiable.
@@ -455,9 +460,10 @@ gallery:
       Pourquoi ces chiffres sont-ils si différents :
 
       Les agresseurs ciblent plusieurs vulnérabilités :
-      → Moins de protection (la police, la justice et les plateformes les ignorent davantage)
-      → Plus d'impunité (les agresseurs savent qu'ils s'en tireront)
-      → Une déshumanisation systémique (la société leur accorde moins de valeur)
+
+      - Moins de protection (la police, la justice et les plateformes les ignorent davantage)
+      - Plus d'impunité (les agresseurs savent qu'ils s'en tireront)
+      - Une déshumanisation systémique (la société leur accorde moins de valeur)
 
       À chaque femme qui vit à ces intersections :
       Votre existence n'est pas négociable.
@@ -498,11 +504,12 @@ gallery:
       19% of female journalists surveyed said they avoided covering certain topics (beats), such as gender issues or politics and elections, because of the likelihood of being exposed to online violence.
 
       Even though we cannot calculate exactly how much self-censorship costs, we know that:
-      → Fewer women leaders = less diversity in decision-making = lower economic performance
-      → Fewer women entrepreneurs = less innovation = less growth
-      → Fewer women in STEM = less technological advancement
-      → Fewer women journalists = less coverage of certain topics
-      → Fewer women in politics = fewer representative laws
+
+      - Fewer women leaders = less diversity in decision-making = lower economic performance
+      - Fewer women entrepreneurs = less innovation = less growth
+      - Fewer women in STEM = less technological advancement
+      - Fewer women journalists = less coverage of certain topics
+      - Fewer women in politics = fewer representative laws
 
       To all the women who have remained silent:
       Your silence was not weakness. It was survival in a hostile system.
@@ -539,11 +546,12 @@ gallery:
       19 % des femmes journalistes interrogées ont dit avoir évité de couvrir certains sujets, comme les questions de genre, la politique ou les élections, à cause du risque d'être exposées à la violence en ligne.
 
       Même si nous ne pouvons pas calculer exactement ce que coûte l'autocensure, nous savons que :
-      → Moins de femmes dirigeantes = moins de diversité dans les décisions = performance économique plus faible
-      → Moins de femmes entrepreneures = moins d'innovation = moins de croissance
-      → Moins de femmes en STIM = moins d'avancées technologiques
-      → Moins de femmes journalistes = moins de couverture de certains sujets
-      → Moins de femmes en politique = moins de lois représentatives
+
+      - Moins de femmes dirigeantes = moins de diversité dans les décisions = performance économique plus faible
+      - Moins de femmes entrepreneures = moins d'innovation = moins de croissance
+      - Moins de femmes en STIM = moins d'avancées technologiques
+      - Moins de femmes journalistes = moins de couverture de certains sujets
+      - Moins de femmes en politique = moins de lois représentatives
 
       À toutes les femmes qui ont gardé le silence :
       Votre silence n'était pas de la faiblesse. C'était de la survie dans un système hostile.
