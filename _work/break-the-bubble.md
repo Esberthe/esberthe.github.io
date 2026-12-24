@@ -542,26 +542,37 @@ gallery:
     caption: Day 10
     text: |
       She matched with him on Hinge.
-      His profile looked perfect: Dr. Stephen Matthews, a cardiologist in Denver.
+      His profile looked perfect: a doctor, a cardiologist in Denver.
+      First date. Then nothing.
 
-      In September 2020, she reported him to Hinge.
-      In January 2021, he was back on the app. She reported him a second time.
-      Hinge told her he was permanently banned.
+      She woke up on the floor of his home.
+      She was hospitalized.
 
-      About two years later, his profile was there again. Same name. Same photos. Same phone number.
+      She did what we are always told to do: she reported him.
+      Hinge replied that its team was handling it.
 
-      **She wasn't the only one.**
-      Between 2019 and 2023: at least 10 women.
-      Same story. Same man. A date, a drink, then a blackout.
-      Other women had reported him. He kept swiping.
+      Four months later, she is on the app. A new match.
+      It's him.
 
-      **October 2024: 158 years to life in prison.**
-      Justice, at last.
+      She had to write to Hinge again. Tell it all a second time.
+      She was told he was permanently banned.
 
-      But the investigation by The Markup, copublished with The Guardian and The 19th, revealed the truth:
-      → Match Group had received a first report as early as September 2020
-      → His profile was even promoted as a "Standout" in 2022
-      → Only his arrest got him off the apps
+      **January 2023. Another woman. She is 22.**
+      Same app. Same man. Two drinks.
+      Fifteen minutes later, her memory stops.
+      The next day, she wakes up at home with cuts, a bump on her forehead and no memory of the night.
+      She would later learn that a woman had reported him before her. Twice.
+
+      **They weren't the only ones.**
+      At least 15 women said he drugged or raped them.
+      Around Christmas 2022, in a Denver Facebook group, they began to recognize themselves in each other's stories. Some had been waiting for someone to finally speak about him.
+
+      Then one of them went to the police.
+      And at the trial, eleven women testified.
+
+      October 2024: Stephen Matthews is sentenced to 158 years to life in prison.
+
+      **They are the ones who stopped him. Not the app.**
 
       💔 Let's be clear about what happened.
       This is NOT a story about one isolated monster. This IS a story about a system that failed.
@@ -578,29 +589,40 @@ gallery:
 
       Six women are now suing Match Group. In December 2026, a Denver judge refused to dismiss their lawsuit.
 
-      📚 Sources: [The Markup](https://themarkup.org/investigations/2025/02/13/dating-app-tinder-hinge-cover-up), [The 19th](https://19thnews.org/2025/02/dating-app-sexual-assault-rape/), [CBS News](https://www.cbsnews.com/amp/colorado/news/stephen-matthews-hinge-lawsuit-rape-denver), [Pew Research Center](https://www.pewresearch.org/wp-content/uploads/sites/20/2023/01/PI_2023.02.02_Onilne-Dating_FINAL.pdf), [Law Commentary](https://www.lawcommentary.com/articles/tinder-hinge-match-serial-rapist-lawsuit)
+      📚 These accounts come from what the women told the court and journalists. Sources: [The Markup](https://themarkup.org/investigations/2025/02/13/dating-app-tinder-hinge-cover-up), [The 19th](https://19thnews.org/2025/02/dating-app-sexual-assault-rape/), [CBS News](https://www.cbsnews.com/amp/colorado/news/stephen-matthews-hinge-lawsuit-rape-denver), [Pew Research Center](https://www.pewresearch.org/wp-content/uploads/sites/20/2023/01/PI_2023.02.02_Onilne-Dating_FINAL.pdf), [Law & Crime](https://lawandcrime.com/crime/you-have-diminished-this-world-judge-upbraids-cardiologist-who-drugged-sexually-assaulted-women-he-met-on-dating-app-sentencing-him-to-158-years/), [Law Commentary](https://www.lawcommentary.com/articles/tinder-hinge-match-serial-rapist-lawsuit)
     text_fr: |
       Elle a matché avec lui sur Hinge.
-      Son profil semblait parfait : Dr Stephen Matthews, cardiologue à Denver.
+      Son profil semblait parfait : un médecin, cardiologue à Denver.
+      Premier rendez-vous. Puis plus rien.
 
-      En septembre 2020, elle l'a signalé à Hinge.
-      En janvier 2021, il était de retour sur l'app. Elle l'a signalé une deuxième fois.
-      Hinge lui a répondu qu'il était banni définitivement.
+      Elle s'est réveillée par terre, chez lui.
+      Elle a été hospitalisée.
 
-      Environ deux ans plus tard, son profil était encore là. Même nom. Mêmes photos. Même numéro de téléphone.
+      Elle a fait ce qu'on nous dit toujours de faire : elle l'a signalé.
+      Hinge a répondu que son équipe s'en occupait.
 
-      **Elle n'était pas la seule.**
-      Entre 2019 et 2023 : au moins 10 femmes.
-      Même histoire. Même homme. Un rendez-vous, un verre, puis un trou noir.
-      D'autres femmes l'avaient signalé. Il continuait à swiper.
+      Quatre mois plus tard, elle est sur l'app. Un nouveau match.
+      C'est lui.
 
-      **Octobre 2024 : de 158 ans de prison à la perpétuité.**
-      Justice, enfin.
+      Elle a dû réécrire à Hinge. Tout raconter une deuxième fois.
+      On lui a répondu qu'il était banni définitivement.
 
-      Mais l'enquête de The Markup, publiée avec The Guardian et The 19th, a révélé la vérité :
-      → Match Group avait reçu un premier signalement dès septembre 2020
-      → Son profil a même été mis en avant comme « Standout » en 2022
-      → Seule son arrestation l'a retiré des apps
+      **Janvier 2023. Une autre femme. Elle a 22 ans.**
+      Même app. Même homme. Deux verres.
+      Quinze minutes plus tard, sa mémoire s'arrête.
+      Le lendemain, elle se réveille chez elle avec des coupures, une bosse au front et aucun souvenir.
+      Elle apprendra plus tard qu'une femme l'avait signalé avant elle. Deux fois.
+
+      **Elles n'étaient pas les seules.**
+      Au moins 15 femmes ont dit avoir été droguées ou violées par lui.
+      Autour de Noël 2022, dans un groupe Facebook de Denver, elles ont commencé à se reconnaître dans les histoires des autres. Certaines attendaient que quelqu'un parle enfin de lui.
+
+      Puis l'une d'elles est allée voir la police.
+      Et au procès, onze femmes ont témoigné.
+
+      Octobre 2024 : Stephen Matthews est condamné à une peine de 158 ans de prison à la perpétuité.
+
+      **Ce sont elles qui l'ont arrêté. Pas l'app.**
 
       💔 Comprenons bien ce qui s'est passé.
       CE N'EST PAS une histoire sur un monstre isolé. C'EST une histoire sur un système qui a échoué.
@@ -617,7 +639,7 @@ gallery:
 
       Six femmes poursuivent maintenant Match Group. En décembre 2026, un juge de Denver a refusé de rejeter leur poursuite.
 
-      📚 Sources : [The Markup](https://themarkup.org/investigations/2025/02/13/dating-app-tinder-hinge-cover-up), [The 19th](https://19thnews.org/2025/02/dating-app-sexual-assault-rape/), [CBS News](https://www.cbsnews.com/amp/colorado/news/stephen-matthews-hinge-lawsuit-rape-denver), [Pew Research Center](https://www.pewresearch.org/wp-content/uploads/sites/20/2023/01/PI_2023.02.02_Onilne-Dating_FINAL.pdf), [Law Commentary](https://www.lawcommentary.com/articles/tinder-hinge-match-serial-rapist-lawsuit)
+      📚 Ces récits viennent de ce que les femmes ont raconté au tribunal et aux journalistes. Sources : [The Markup](https://themarkup.org/investigations/2025/02/13/dating-app-tinder-hinge-cover-up), [The 19th](https://19thnews.org/2025/02/dating-app-sexual-assault-rape/), [CBS News](https://www.cbsnews.com/amp/colorado/news/stephen-matthews-hinge-lawsuit-rape-denver), [Pew Research Center](https://www.pewresearch.org/wp-content/uploads/sites/20/2023/01/PI_2023.02.02_Onilne-Dating_FINAL.pdf), [Law & Crime](https://lawandcrime.com/crime/you-have-diminished-this-world-judge-upbraids-cardiologist-who-drugged-sexually-assaulted-women-he-met-on-dating-app-sentencing-him-to-158-years/), [Law Commentary](https://www.lawcommentary.com/articles/tinder-hinge-match-serial-rapist-lawsuit)
   - src: /assets/img/work/bubble-bystander.webp
     alt: "Bystander or ally?"
     caption: Day 11
