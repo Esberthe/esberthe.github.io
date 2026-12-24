@@ -543,7 +543,7 @@ gallery:
     text: |
       She matched with him on Hinge.
       His profile looked perfect: a doctor, a cardiologist in Denver.
-      First date. Then nothing.
+      On their first date, he drugged her. She lost consciousness.
 
       She woke up on the floor of his home.
       She was hospitalized.
@@ -593,7 +593,7 @@ gallery:
     text_fr: |
       Elle a matché avec lui sur Hinge.
       Son profil semblait parfait : un médecin, cardiologue à Denver.
-      Premier rendez-vous. Puis plus rien.
+      Au premier rendez-vous, il l'a droguée. Elle a perdu connaissance.
 
       Elle s'est réveillée par terre, chez lui.
       Elle a été hospitalisée.
