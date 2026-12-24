@@ -20,10 +20,11 @@ gallery:
       Every day, women face harassment, threats, doxxing, and cyberstalking in digital spaces that should empower them, not break them. Behind every cracked screen is a woman whose safety, privacy, and peace have been invaded.
 
       Over the next 15 days, I'll be sharing:
-      ✨ Eye-opening statistics about digital gender-based violence
-      ✨ Stories of resilience and resistance
-      ✨ Concrete actions we can ALL take to make online spaces safer
-      ✨ Resources
+
+      - Eye-opening statistics about digital gender-based violence
+      - Stories of resilience and resistance
+      - Concrete actions we can ALL take to make online spaces safer
+      - Resources
 
       Because there is #NoExcuse for online abuse.
     text_fr: |
@@ -33,10 +34,11 @@ gallery:
       Chaque jour, des femmes subissent du harcèlement, des menaces, du doxxing et de la cybertraque dans des espaces numériques qui devraient leur donner du pouvoir, pas les briser. Derrière chaque écran fissuré, il y a une femme dont la sécurité, la vie privée et la tranquillité ont été envahies.
 
       Au cours des 15 prochains jours, je partagerai :
-      ✨ Des statistiques révélatrices sur la violence numérique basée sur le genre
-      ✨ Des histoires de résilience et de résistance
-      ✨ Des gestes concrets que nous pouvons TOUS poser pour rendre les espaces en ligne plus sûrs
-      ✨ Des ressources
+
+      - Des statistiques révélatrices sur la violence numérique basée sur le genre
+      - Des histoires de résilience et de résistance
+      - Des gestes concrets que nous pouvons TOUS poser pour rendre les espaces en ligne plus sûrs
+      - Des ressources
 
       Parce qu'il n'y a #PasDExcuse pour les abus en ligne.
   - src: /assets/img/work/bubble-02.webp
@@ -48,7 +50,7 @@ gallery:
 
       The screen may turn off, but the trauma doesn’t.
 
-      📊 Did you know?
+      Did you know?
 
       - In 2018, 25% of young adults (18-29) reported experiencing cybervictimization
       - The risk of cyber bullying is higher among non-binary youth (52%), First Nations youth living off reserve (34%), Youth with educational accommodation (27%)
@@ -63,7 +65,7 @@ gallery:
 
       L'écran peut s'éteindre, mais le traumatisme, lui, reste.
 
-      📊 Le saviez-vous ?
+      Le saviez-vous ?
 
       - En 2018, 25 % des jeunes adultes (18-29 ans) ont déclaré avoir été victimes de cyberharcèlement.
       - Le risque de cyberharcèlement est plus élevé chez les jeunes non binaires (52 %), les jeunes des Premières Nations vivant hors réserve (34 %) et les jeunes bénéficiant d'aménagements scolaires (27 %).
@@ -76,7 +78,7 @@ gallery:
     alt: "Your silence has a cost"
     caption: Day 3
     text: |
-      The notifications never stop. Neither does the trauma. 📱💔
+      The notifications never stop. Neither does the trauma.
 
       Imagine this: You wake up to 47 notifications. Most are threats.
       You're at work. Your phone buzzes. More harassment.
@@ -86,7 +88,7 @@ gallery:
       It follows you everywhere.
       It infiltrates your peace, your work, your relationships, your mental health.
 
-      📊 The impact on their lives is devastating:
+      The impact on their lives is devastating:
 
       12% of young adults who had been bullied online were more likely to carry personal safety items for self-defence, from whistle and pepper spray, to in some cases, knives.
 
@@ -100,19 +102,20 @@ gallery:
       But the trauma? That's very real.
       Your silence as a bystander has a cost.
 
-      💬 What can we do?
-      ✅ Take online harassment as seriously as offline harassment
-      ✅ Provide mental health support for survivors
-      ✅ Hold platforms accountable for inadequate protections
-      ✅ Stop victim-blaming ("just log off")
+      What can we do?
+
+      - Take online harassment as seriously as offline harassment
+      - Provide mental health support for survivors
+      - Hold platforms accountable for inadequate protections
+      - Stop victim-blaming ("just log off")
 
       To every woman enduring this: Your pain is valid. The impact is real. You deserve safety, online and offline.
 
-      💬 How do you think we can better support the mental health of those experiencing online harassment?
+      How do you think we can better support the mental health of those experiencing online harassment?
 
       Stats from Statistics Canada \| Statistique Canada : <https://lnkd.in/eyr4JMDq>
     text_fr: |
-      Les notifications ne s'arrêtent jamais. Le traumatisme non plus. 📱💔
+      Les notifications ne s'arrêtent jamais. Le traumatisme non plus.
 
       Imaginez : vous vous réveillez avec 47 notifications. La plupart sont des menaces.
       Vous êtes au travail. Votre téléphone vibre. Encore du harcèlement.
@@ -122,7 +125,7 @@ gallery:
       Il vous suit partout.
       Il s'infiltre dans votre tranquillité, votre travail, vos relations, votre santé mentale.
 
-      📊 Les conséquences sur leur vie sont dévastatrices :
+      Les conséquences sur leur vie sont dévastatrices :
 
       12 % des jeunes adultes qui avaient subi de l'intimidation en ligne étaient plus susceptibles de porter sur eux des objets pour se défendre, du sifflet et du gaz poivré jusqu'à, dans certains cas, des couteaux.
 
@@ -136,15 +139,16 @@ gallery:
       Mais le traumatisme ? Lui, il est bien réel.
       Votre silence de témoin a un prix.
 
-      💬 Que pouvons-nous faire ?
-      ✅ Prendre le harcèlement en ligne aussi au sérieux que le harcèlement hors ligne
-      ✅ Offrir du soutien en santé mentale aux survivantes
-      ✅ Tenir les plateformes responsables de leurs protections insuffisantes
-      ✅ Arrêter de blâmer les victimes (« déconnecte-toi »)
+      Que pouvons-nous faire ?
+
+      - Prendre le harcèlement en ligne aussi au sérieux que le harcèlement hors ligne
+      - Offrir du soutien en santé mentale aux survivantes
+      - Tenir les plateformes responsables de leurs protections insuffisantes
+      - Arrêter de blâmer les victimes (« déconnecte-toi »)
 
       À chaque femme qui endure cela : votre douleur est légitime. Les conséquences sont réelles. Vous méritez d'être en sécurité, en ligne et hors ligne.
 
-      💬 Selon vous, comment mieux soutenir la santé mentale des personnes qui subissent du harcèlement en ligne ?
+      Selon vous, comment mieux soutenir la santé mentale des personnes qui subissent du harcèlement en ligne ?
 
       Statistiques de Statistics Canada \| Statistique Canada : <https://lnkd.in/eyr4JMDq>
   - src: /assets/img/work/bubble-04.webp
@@ -154,7 +158,7 @@ gallery:
       Let's talk about the manosphere and why it's everyone's problem.
       It's not just "guys venting online." It's a thriving ecosystem of forums, influencers, and algorithms that systematically dehumanize women and radicalize men toward violence.
 
-      📊 Here's what the data shows:
+      Here's what the data shows:
 
       - 64% of cybervictimization is perpetrated by men
       - 73% of women victims say their harasser was male
@@ -163,21 +167,23 @@ gallery:
       According to an Amnesty International study, a woman somewhere in the world is subjected to an abusive tweet every thirty seconds.
 
       Here's how it works:
-      📱 A "harmless" meme gets shared
-      🔄 Algorithms reward extreme content
-      💬 Comment sections radicalize
-      🎯 Women become targets, doxxed, harassed, threatened
-      ⚡ Online hate becomes offline violence
+
+      - A "harmless" meme gets shared
+      - Algorithms reward extreme content
+      - Comment sections radicalize
+      - Women become targets, doxxed, harassed, threatened
+      - Online hate becomes offline violence
 
       From incel forums to "alpha male" influencers with millions of followers this content doesn't exist in a vacuum.
       Every share. Every like. Every algorithm pushes the normalization of the dehumanization of women.
       And when hate is normalized? Violence isn't far behind.
 
       We need to:
-      ✅ Hold platforms accountable for amplifying misogyny
-      ✅ Deplatform creators who profit from hate
-      ✅ Call out casual misogyny when we see it
-      ✅ Teach digital literacy that recognizes radicalization
+
+      - Hold platforms accountable for amplifying misogyny
+      - Deplatform creators who profit from hate
+      - Call out casual misogyny when we see it
+      - Teach digital literacy that recognizes radicalization
 
       Silence is complicity. Shares have consequences.
 
@@ -186,7 +192,7 @@ gallery:
       Parlons de la manosphère, et de pourquoi elle est le problème de tout le monde.
       Ce ne sont pas juste « des gars qui se défoulent en ligne ». C'est un écosystème florissant de forums, d'influenceurs et d'algorithmes qui déshumanise systématiquement les femmes et radicalise les hommes vers la violence.
 
-      📊 Voici ce que montrent les données :
+      Voici ce que montrent les données :
 
       - 64 % de la cybervictimisation est commise par des hommes
       - 73 % des femmes victimes disent que leur harceleur était un homme
@@ -195,21 +201,23 @@ gallery:
       Selon une étude d'Amnesty International, une femme quelque part dans le monde reçoit un tweet abusif toutes les trente secondes.
 
       Voici comment ça fonctionne :
-      📱 Un mème « inoffensif » est partagé
-      🔄 Les algorithmes récompensent le contenu extrême
-      💬 Les sections de commentaires radicalisent
-      🎯 Des femmes deviennent des cibles : doxxées, harcelées, menacées
-      ⚡ La haine en ligne devient de la violence hors ligne
+
+      - Un mème « inoffensif » est partagé
+      - Les algorithmes récompensent le contenu extrême
+      - Les sections de commentaires radicalisent
+      - Des femmes deviennent des cibles : doxxées, harcelées, menacées
+      - La haine en ligne devient de la violence hors ligne
 
       Des forums d'incels aux influenceurs « mâles alpha » suivis par des millions de personnes, ce contenu n'existe pas en vase clos.
       Chaque partage. Chaque j'aime. Chaque algorithme contribue à normaliser la déshumanisation des femmes.
       Et quand la haine est normalisée ? La violence n'est pas loin.
 
       Nous devons :
-      ✅ Tenir les plateformes responsables d'amplifier la misogynie
-      ✅ Exclure des plateformes les créateurs qui profitent de la haine
-      ✅ Dénoncer la misogynie ordinaire quand nous la voyons
-      ✅ Enseigner une littératie numérique qui reconnaît la radicalisation
+
+      - Tenir les plateformes responsables d'amplifier la misogynie
+      - Exclure des plateformes les créateurs qui profitent de la haine
+      - Dénoncer la misogynie ordinaire quand nous la voyons
+      - Enseigner une littératie numérique qui reconnaît la radicalisation
 
       Le silence est une complicité. Les partages ont des conséquences.
 
@@ -218,57 +226,63 @@ gallery:
     alt: "Your body, their weapon"
     caption: Day 5
     text: |
-      Your body. Their weapon. 📸
+      Your body. Their weapon.
 
       Digital violence doesn't stop at words. It weaponizes women's bodies.
       Today, we're talking about image-based abuse, from non-consensual sharing of intimate images to deepfakes, etc.
 
-      📊 The global reality:
+      The global reality:
 
       - 90% of victims are women
       - In some cases, the perpetrator is an ex-partner
       - 2% of young adults in Canada reported that someone posted or threatened to post intimate images without consent
 
       And here's the cruellest part: Society still blames victims.
-      ❌ "Why did you take those photos?"
-      ❌ "You should have known better."
-      ❌ "What did you expect?"
+
+      - "Why did you take those photos?"
+      - "You should have known better."
+      - "What did you expect?"
+
       NO.
 
       Consent to create ≠ consent to share. Trust should never be weaponized.
 
       What needs to change:
-      ✅ Legal: Criminalize non-consensual image sharing everywhere (it's still not illegal in all jurisdictions)
-      ✅ Tech: Platforms must use image-matching technology to prevent re-uploads
-      ✅ Social: Stop victim-blaming. Start holding perpetrators accountable
-      ✅ Support: Fund removal services and mental health resources for survivors
+
+      - Legal: Criminalize non-consensual image sharing everywhere (it's still not illegal in all jurisdictions)
+      - Tech: Platforms must use image-matching technology to prevent re-uploads
+      - Social: Stop victim-blaming. Start holding perpetrators accountable
+      - Support: Fund removal services and mental health resources for survivors
 
       Stats from <https://lnkd.in/eeWzx3Ne> and Stats Canada
     text_fr: |
-      Votre corps. Leur arme. 📸
+      Votre corps. Leur arme.
 
       La violence numérique ne s'arrête pas aux mots. Elle fait du corps des femmes une arme.
       Aujourd'hui, nous parlons des abus basés sur l'image : partage non consensuel d'images intimes, hypertrucages (deepfakes), etc.
 
-      📊 La réalité mondiale :
+      La réalité mondiale :
 
       - 90 % des victimes sont des femmes
       - Dans certains cas, l'agresseur est un ex-partenaire
       - 2 % des jeunes adultes au Canada ont déclaré que quelqu'un avait publié ou menacé de publier des images intimes sans consentement
 
       Et voici le plus cruel : la société blâme encore les victimes.
-      ❌ « Pourquoi as-tu pris ces photos ? »
-      ❌ « Tu aurais dû t'en douter. »
-      ❌ « Tu t'attendais à quoi ? »
+
+      - « Pourquoi as-tu pris ces photos ? »
+      - « Tu aurais dû t'en douter. »
+      - « Tu t'attendais à quoi ? »
+
       NON.
 
       Consentir à créer ≠ consentir à partager. La confiance ne devrait jamais devenir une arme.
 
       Ce qui doit changer :
-      ✅ Lois : criminaliser partout le partage non consensuel d'images (ce n'est pas encore illégal dans tous les pays et territoires)
-      ✅ Technologie : les plateformes doivent utiliser la reconnaissance d'images pour empêcher les republications
-      ✅ Société : arrêter de blâmer les victimes. Commencer à tenir les agresseurs responsables
-      ✅ Soutien : financer des services de retrait et des ressources en santé mentale pour les survivantes
+
+      - Lois : criminaliser partout le partage non consensuel d'images (ce n'est pas encore illégal dans tous les pays et territoires)
+      - Technologie : les plateformes doivent utiliser la reconnaissance d'images pour empêcher les republications
+      - Société : arrêter de blâmer les victimes. Commencer à tenir les agresseurs responsables
+      - Soutien : financer des services de retrait et des ressources en santé mentale pour les survivantes
 
       Statistiques de <https://lnkd.in/eeWzx3Ne> et de Statistique Canada
   - src: /assets/img/work/bubble-06.webp
@@ -284,7 +298,7 @@ gallery:
       And there's nothing you can do about it.
       Welcome to the hell of deepfakes.
 
-      This is no longer science fiction or a Black Mirror episode. 🤖 The new weapon of digital violence:
+      This is no longer science fiction or a Black Mirror episode. The new weapon of digital violence:
 
       - A global survey revealed that 38% of women have a personal experience of online violence.
       - The total number of deepfake videos online in 2023 was 550% higher than in 2019.
@@ -294,7 +308,7 @@ gallery:
 
       Technology is not neutral. It amplifies existing violence.
 
-      💬 What can be done?
+      What can be done?
 
       - Demand laws criminalizing non-consensual deepfakes
       - Hold platforms that host this content accountable
@@ -312,7 +326,7 @@ gallery:
       Et vous ne pouvez rien y faire.
       Bienvenue dans l'enfer des deepfakes.
 
-      Ce n'est plus de la science-fiction ni un épisode de Black Mirror. 🤖 La nouvelle arme de la violence numérique :
+      Ce n'est plus de la science-fiction ni un épisode de Black Mirror. La nouvelle arme de la violence numérique :
 
       - Un sondage mondial a révélé que 38 % des femmes ont personnellement vécu de la violence en ligne.
       - Le nombre total de vidéos deepfake en ligne en 2023 était de 550 % supérieur à celui de 2019.
@@ -322,7 +336,7 @@ gallery:
 
       La technologie n'est pas neutre. Elle amplifie la violence qui existe déjà.
 
-      💬 Que peut-on faire ?
+      Que peut-on faire ?
 
       - Exiger des lois qui criminalisent les deepfakes non consensuels
       - Tenir responsables les plateformes qui hébergent ce contenu
@@ -343,14 +357,14 @@ gallery:
 
       Connected devices (IoT - Internet of Things) promise comfort and security. But for millions of women, they have become tools of surveillance, control, and psychological terror.
 
-      📊 A few alarming data:
+      A few alarming data:
 
       - In 2023, a total of 31,031 unique users were affected by stalkerware
       - 40% of respondents reported experiencing stalking or suspecting they had been stalked
 
       And these data are just the tip of the iceberg. Many victims are not even aware that they are being monitored.
 
-      📱 Devices most commonly used for abuse:
+      Devices most commonly used for abuse:
 
       1. Ring doorbells
       2. Amazon Alexa & Echo
@@ -377,14 +391,14 @@ gallery:
 
       Les appareils connectés (IdO, l'Internet des objets) promettent confort et sécurité. Mais pour des millions de femmes, ils sont devenus des outils de surveillance, de contrôle et de terreur psychologique.
 
-      📊 Quelques données alarmantes :
+      Quelques données alarmantes :
 
       - En 2023, 31 031 utilisateurs uniques au total ont été touchés par des logiciels de traque (stalkerware)
       - 40 % des répondants ont déclaré avoir été traqués ou soupçonner de l'avoir été
 
       Et ces données ne sont que la pointe de l'iceberg. Beaucoup de victimes ne savent même pas qu'elles sont surveillées.
 
-      📱 Appareils les plus souvent utilisés pour ces abus :
+      Appareils les plus souvent utilisés pour ces abus :
 
       1. Sonnettes Ring
       2. Amazon Alexa et Echo
@@ -407,21 +421,21 @@ gallery:
     text: |
       Digital violence does not affect all women in the same way.
 
-      📊 The numbers reveal systemic injustice:
+      The numbers reveal systemic injustice:
 
       - LGBTQ2 young adults are the group most likely to be victims of cyber victimization in general, with a rate of 49% compared to non-LGBTQ2 individuals (23%).
       - In Canada, First Nations women (46%) and Métis women (31%) are among the groups at highest risk of cyber victimization.
       - Women with disabilities are significantly more affected, with a cyber victimization rate among young adults (18-29 years old) of 39% in Canada.
       - 35% more abusive tweets were directed toward Black and Asian people involved in the public sphere in the UK
 
-      ⚠️ Why are these numbers so different:
+      Why are these numbers so different:
 
       Abusers target multiple vulnerabilities:
       → Less protection (police, justice, platforms ignore them more)
       → More impunity (abusers know they'll get away with it)
       → Systemic dehumanization (society values them less)
 
-      💪 To every woman living at these intersections:
+      To every woman living at these intersections:
       Your existence is not negotiable.
       Your humanity is not up for debate.
       Your safety is not optional.
@@ -431,21 +445,21 @@ gallery:
     text_fr: |
       La violence numérique ne touche pas toutes les femmes de la même façon.
 
-      📊 Les chiffres révèlent une injustice systémique :
+      Les chiffres révèlent une injustice systémique :
 
       - Les jeunes adultes LGBTQ2 sont le groupe le plus susceptible d'être victime de cybervictimisation en général, avec un taux de 49 % comparativement à 23 % chez les personnes non LGBTQ2.
       - Au Canada, les femmes des Premières Nations (46 %) et les femmes métisses (31 %) font partie des groupes les plus à risque de cybervictimisation.
       - Les femmes en situation de handicap sont nettement plus touchées, avec un taux de cybervictimisation de 39 % chez les jeunes adultes (18 à 29 ans) au Canada.
       - Au Royaume-Uni, 35 % de tweets abusifs de plus visaient des personnes noires et asiatiques engagées dans la sphère publique
 
-      ⚠️ Pourquoi ces chiffres sont-ils si différents :
+      Pourquoi ces chiffres sont-ils si différents :
 
       Les agresseurs ciblent plusieurs vulnérabilités :
       → Moins de protection (la police, la justice et les plateformes les ignorent davantage)
       → Plus d'impunité (les agresseurs savent qu'ils s'en tireront)
       → Une déshumanisation systémique (la société leur accorde moins de valeur)
 
-      💪 À chaque femme qui vit à ces intersections :
+      À chaque femme qui vit à ces intersections :
       Votre existence n'est pas négociable.
       Votre humanité n'est pas matière à débat.
       Votre sécurité n'est pas facultative.
@@ -464,7 +478,7 @@ gallery:
       She chose a “safer” topic.
       She thought about running for office.
       She looked at what happens to other women and said no.
-      This is the invisible cost of self-censorship. What we lose when women remain silent 🤐.
+      This is the invisible cost of self-censorship. What we lose when women remain silent.
 
       There is a lot of talk about the violence women experience online.
       We talk less about what they don't do because of this violence.
@@ -476,7 +490,7 @@ gallery:
       The voices that are silent.
       Self-censorship is not a choice. It is survival.
 
-      📊 Those stats tell the whole story:
+      Those stats tell the whole story:
       According to a 2017 survey in eight countries, 32% of women who'd been abused or harassed online stopped sharing their opinions on certain topics.
 
       Nearly one-third (38%) of female journalists surveyed said they used withdrawal as a survival tactic to make themselves less visible on social media
@@ -505,7 +519,7 @@ gallery:
       Elle a choisi un sujet plus « sûr ».
       Elle pensait se présenter à des élections.
       Elle a vu ce qui arrive aux autres femmes et a dit non.
-      Voilà le coût invisible de l'autocensure. Ce que nous perdons quand les femmes se taisent 🤐.
+      Voilà le coût invisible de l'autocensure. Ce que nous perdons quand les femmes se taisent.
 
       On parle beaucoup de la violence que les femmes subissent en ligne.
       On parle moins de ce qu'elles ne font pas à cause de cette violence.
@@ -517,7 +531,7 @@ gallery:
       Les voix qui se taisent.
       L'autocensure n'est pas un choix. C'est de la survie.
 
-      📊 Ces statistiques disent tout :
+      Ces statistiques disent tout :
       Selon un sondage mené en 2017 dans huit pays, 32 % des femmes ayant subi des abus ou du harcèlement en ligne ont cessé de partager leurs opinions sur certains sujets.
 
       Près du tiers (38 %) des femmes journalistes interrogées ont dit utiliser le retrait comme tactique de survie pour se rendre moins visibles sur les réseaux sociaux
@@ -574,7 +588,7 @@ gallery:
 
       **They are the ones who stopped him. Not the app.**
 
-      💔 Let's be clear about what happened.
+      Let's be clear about what happened.
       This is NOT a story about one isolated monster. This IS a story about a system that failed.
       The victims did everything right. It was the platform that had to act.
 
@@ -582,14 +596,14 @@ gallery:
       → Controls half of the world's online dating market
       → Valued at $8.5 billion
 
-      📊 This is not isolated (United States, 2022):
+      This is not isolated (United States, 2022):
       → 48% of people who have used a dating app experienced at least one unwanted behaviour there
       → 56% of women under 50 who have used them received unsolicited sexual content
       → 57% of women say these apps are not safe
 
       Six women are now suing Match Group. In December 2026, a Denver judge refused to dismiss their lawsuit.
 
-      📚 These accounts come from what the women told the court and journalists. Sources: [The Markup](https://themarkup.org/investigations/2025/02/13/dating-app-tinder-hinge-cover-up), [The 19th](https://19thnews.org/2025/02/dating-app-sexual-assault-rape/), [CBS News](https://www.cbsnews.com/amp/colorado/news/stephen-matthews-hinge-lawsuit-rape-denver), [Pew Research Center](https://www.pewresearch.org/wp-content/uploads/sites/20/2023/01/PI_2023.02.02_Onilne-Dating_FINAL.pdf), [Law & Crime](https://lawandcrime.com/crime/you-have-diminished-this-world-judge-upbraids-cardiologist-who-drugged-sexually-assaulted-women-he-met-on-dating-app-sentencing-him-to-158-years/), [Law Commentary](https://www.lawcommentary.com/articles/tinder-hinge-match-serial-rapist-lawsuit)
+      These accounts come from what the women told the court and journalists. Sources: [The Markup](https://themarkup.org/investigations/2025/02/13/dating-app-tinder-hinge-cover-up), [The 19th](https://19thnews.org/2025/02/dating-app-sexual-assault-rape/), [CBS News](https://www.cbsnews.com/amp/colorado/news/stephen-matthews-hinge-lawsuit-rape-denver), [Pew Research Center](https://www.pewresearch.org/wp-content/uploads/sites/20/2023/01/PI_2023.02.02_Onilne-Dating_FINAL.pdf), [Law & Crime](https://lawandcrime.com/crime/you-have-diminished-this-world-judge-upbraids-cardiologist-who-drugged-sexually-assaulted-women-he-met-on-dating-app-sentencing-him-to-158-years/), [Law Commentary](https://www.lawcommentary.com/articles/tinder-hinge-match-serial-rapist-lawsuit)
     text_fr: |
       Elle a matché avec lui sur Hinge.
       Son profil semblait parfait : un médecin, cardiologue à Denver.
@@ -624,7 +638,7 @@ gallery:
 
       **Ce sont elles qui l'ont arrêté. Pas l'app.**
 
-      💔 Comprenons bien ce qui s'est passé.
+      Comprenons bien ce qui s'est passé.
       CE N'EST PAS une histoire sur un monstre isolé. C'EST une histoire sur un système qui a échoué.
       Les victimes ont tout fait correctement. C'est la plateforme qui devait agir.
 
@@ -632,14 +646,14 @@ gallery:
       → Contrôle la moitié du marché mondial des rencontres en ligne
       → 8,5 milliards de dollars de valeur
 
-      📊 Ce n'est pas isolé (États-Unis, 2022) :
+      Ce n'est pas isolé (États-Unis, 2022) :
       → 48 % des personnes qui ont utilisé une dating app y ont vécu au moins un comportement non désiré
       → 56 % des utilisatrices de moins de 50 ans ont reçu du contenu sexuel non sollicité
       → 57 % des femmes disent que ces apps ne sont pas sûres
 
       Six femmes poursuivent maintenant Match Group. En décembre 2026, un juge de Denver a refusé de rejeter leur poursuite.
 
-      📚 Ces récits viennent de ce que les femmes ont raconté au tribunal et aux journalistes. Sources : [The Markup](https://themarkup.org/investigations/2025/02/13/dating-app-tinder-hinge-cover-up), [The 19th](https://19thnews.org/2025/02/dating-app-sexual-assault-rape/), [CBS News](https://www.cbsnews.com/amp/colorado/news/stephen-matthews-hinge-lawsuit-rape-denver), [Pew Research Center](https://www.pewresearch.org/wp-content/uploads/sites/20/2023/01/PI_2023.02.02_Onilne-Dating_FINAL.pdf), [Law & Crime](https://lawandcrime.com/crime/you-have-diminished-this-world-judge-upbraids-cardiologist-who-drugged-sexually-assaulted-women-he-met-on-dating-app-sentencing-him-to-158-years/), [Law Commentary](https://www.lawcommentary.com/articles/tinder-hinge-match-serial-rapist-lawsuit)
+      Ces récits viennent de ce que les femmes ont raconté au tribunal et aux journalistes. Sources : [The Markup](https://themarkup.org/investigations/2025/02/13/dating-app-tinder-hinge-cover-up), [The 19th](https://19thnews.org/2025/02/dating-app-sexual-assault-rape/), [CBS News](https://www.cbsnews.com/amp/colorado/news/stephen-matthews-hinge-lawsuit-rape-denver), [Pew Research Center](https://www.pewresearch.org/wp-content/uploads/sites/20/2023/01/PI_2023.02.02_Onilne-Dating_FINAL.pdf), [Law & Crime](https://lawandcrime.com/crime/you-have-diminished-this-world-judge-upbraids-cardiologist-who-drugged-sexually-assaulted-women-he-met-on-dating-app-sentencing-him-to-158-years/), [Law Commentary](https://www.lawcommentary.com/articles/tinder-hinge-match-serial-rapist-lawsuit)
   - src: /assets/img/work/bubble-bystander.webp
     alt: "Bystander or ally?"
     caption: Day 11
@@ -717,7 +731,7 @@ gallery:
       ✗ Bans that are easy to circumvent
       ✗ Sometimes victims are banned instead of the abusers
 
-      💬 To all the women who have experienced this:
+      To all the women who have experienced this:
       You are not alone. You did nothing wrong. You deserved better.
       The system failed you. Not the other way around.
     text_fr: |
@@ -743,7 +757,7 @@ gallery:
       ✗ Bannissements faciles à contourner
       ✗ Parfois, les victimes sont bannies au lieu des agresseurs
 
-      💬 À toutes les femmes qui ont vécu ça :
+      À toutes les femmes qui ont vécu ça :
       Vous n'êtes pas seule. Vous n'avez rien fait de mal. Vous méritiez mieux.
       Le système vous a laissée tomber. Pas l'inverse.
   - src: /assets/img/work/bubble-laws.webp
