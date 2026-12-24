@@ -579,8 +579,6 @@ gallery:
       Six women are now suing Match Group. In December 2026, a Denver judge refused to dismiss their lawsuit.
 
       📚 Sources: [The Markup](https://themarkup.org/investigations/2025/02/13/dating-app-tinder-hinge-cover-up), [The 19th](https://19thnews.org/2025/02/dating-app-sexual-assault-rape/), [CBS News](https://www.cbsnews.com/amp/colorado/news/stephen-matthews-hinge-lawsuit-rape-denver), [Pew Research Center](https://www.pewresearch.org/wp-content/uploads/sites/20/2023/01/PI_2023.02.02_Onilne-Dating_FINAL.pdf), [Law Commentary](https://www.lawcommentary.com/articles/tinder-hinge-match-serial-rapist-lawsuit)
-
-      Help (United States): RAINN 1-800-656-4673
     text_fr: |
       Elle a matché avec lui sur Hinge.
       Son profil semblait parfait : Dr Stephen Matthews, cardiologue à Denver.
@@ -620,8 +618,6 @@ gallery:
       Six femmes poursuivent maintenant Match Group. En décembre 2026, un juge de Denver a refusé de rejeter leur poursuite.
 
       📚 Sources : [The Markup](https://themarkup.org/investigations/2025/02/13/dating-app-tinder-hinge-cover-up), [The 19th](https://19thnews.org/2025/02/dating-app-sexual-assault-rape/), [CBS News](https://www.cbsnews.com/amp/colorado/news/stephen-matthews-hinge-lawsuit-rape-denver), [Pew Research Center](https://www.pewresearch.org/wp-content/uploads/sites/20/2023/01/PI_2023.02.02_Onilne-Dating_FINAL.pdf), [Law Commentary](https://www.lawcommentary.com/articles/tinder-hinge-match-serial-rapist-lawsuit)
-
-      Aide (États-Unis) : RAINN 1-800-656-4673
   - src: /assets/img/work/bubble-bystander.webp
     alt: "Bystander or ally?"
     caption: Day 11
