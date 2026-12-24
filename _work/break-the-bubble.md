@@ -559,7 +559,7 @@ gallery:
 
       **January 2023. Another woman. She is 22.**
       Same app. Same man. Two drinks.
-      Fifteen minutes later, her memory stops.
+      He drugged her. Within fifteen minutes, she blacks out.
       The next day, she wakes up at home with cuts, a bump on her forehead and no memory of the night.
       She would later learn that a woman had reported him before her. Twice.
 
@@ -609,7 +609,7 @@ gallery:
 
       **Janvier 2023. Une autre femme. Elle a 22 ans.**
       Même app. Même homme. Deux verres.
-      Quinze minutes plus tard, sa mémoire s'arrête.
+      Il l'a droguée. En quinze minutes, c'est le trou noir.
       Le lendemain, elle se réveille chez elle avec des coupures, une bosse au front et aucun souvenir.
       Elle apprendra plus tard qu'une femme l'avait signalé avant elle. Deux fois.
 
