@@ -10,6 +10,14 @@ image_alt: "Break the Bubble poster: 16 days, 16 myths, 16 truths"
 in_order: true          
 gallery:
   - year: 2025
+    intro: |
+      The first edition is about digital violence, the theme chosen by UN Women for 2025: harassment, doxxing, deepfakes, stalking through connected devices. One poster a day, each with the text that goes with it.
+
+      Every day for 16 days, we’ll pop one myth about gender-based violence. Because violence isn’t always visible. Because victims aren’t to blame. Because we all have a role to play.
+    intro_fr: |
+      La première édition porte sur la violence numérique, le thème choisi par ONU Femmes pour 2025 : harcèlement, doxxing, deepfakes, surveillance par les appareils connectés. Une affiche par jour, chacune avec son texte.
+
+      Chaque jour pendant 16 jours, nous ferons éclater un mythe sur la violence basée sur le genre. Parce que la violence n’est pas toujours visible. Parce que les victimes ne sont pas coupables. Parce que nous avons tous un rôle à jouer.
     src: /assets/img/work/bubble-01.webp
     alt: "Break the silence, not women"
     caption: Day 1
@@ -854,9 +862,7 @@ description_fr: |
 
   J’ai commencé à lire davantage sur le féminisme, l’activisme et les réalités de la violence basée sur le genre. Ces moments, ces conversations et ces histoires ont façonné mon féminisme d’aujourd’hui et nourrissent mon engagement à créer du changement.
 
-  De ce parcours est née l’idée de Break the Bubble, une campagne de sensibilisation pour les 16 jours d’activisme contre la violence basée sur le genre. Même fictive, elle traduit ma vision d’une initiative forte, qui pousse à réfléchir.
-
-  **Publication de lancement de la campagne.** Chaque jour pendant 16 jours, nous ferons éclater un mythe sur la violence basée sur le genre. Parce que la violence n’est pas toujours visible. Parce que les victimes ne sont pas coupables. Parce que nous avons tous un rôle à jouer.
+  De ce parcours est née l’idée de Break the Bubble, une campagne de sensibilisation pour les 16 jours d’activisme contre la violence basée sur le genre. Même fictive, elle traduit ma vision d’une initiative forte, qui pousse à réfléchir. Cette page va évoluer au fil du temps, avec du nouveau contenu à chaque édition.
 ---
 ![A woman carrying a sleeping child on her back, in black and white](/assets/img/work/activism-cover.webp)
 
@@ -864,6 +870,4 @@ Gender-based violence and feminism are causes that I care deeply about. My passi
 
 I began reading more about feminism, activism, and the realities of gender-based violence. These moments, conversations, and stories shaped the feminist I am today and drive my commitment to creating change.
 
-Inspired by this journey, I imagined Break the Bubble, a campaign designed to raise awareness during the 16 Days of Activism Against Gender-Based Violence. Though fictional, it captures my vision of what a powerful, thought-provoking initiative could look like.
-
-**Introduction post for the campaign.** Every day for 16 days, we’ll pop one myth about gender-based violence. Because violence isn’t always visible. Because victims aren’t to blame. Because we all have a role to play.
+Inspired by this journey, I imagined Break the Bubble, a campaign designed to raise awareness during the 16 Days of Activism Against Gender-Based Violence. Though fictional, it captures my vision of what a powerful, thought-provoking initiative could look like. This page will grow over time, with new material for each edition.

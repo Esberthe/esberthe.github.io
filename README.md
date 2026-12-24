@@ -60,6 +60,8 @@ L'accueil est en français et en anglais. Chaque texte est dans `index.html` (et
 
 Change les deux versions. N'utilise pas de guillemets droits `"` à l'intérieur du texte.
 
+Pour présenter l'année, ajoute sous `year:` un petit texte `intro: |` en anglais et `intro_fr: |` en français (regarde 2025 comme modèle).
+
 ## Ajouter le texte d'une affiche
 
 Dans `_work/break-the-bubble.md`, sous l'affiche, ajoute `text: |` puis ton texte, avec six espaces au début de chaque ligne (regarde Day 1 comme modèle). Il apparaît sous « Read the text ». Pour la version française, ajoute de la même façon `text_fr: |` en dessous.

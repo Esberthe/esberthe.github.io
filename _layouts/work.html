@@ -16,6 +16,7 @@ layout: default
   <div class="gallery{% if page.in_order %} in-order{% endif %}">
   {% for g in page.gallery %}
     {% if g.year %}<h2 class="year">{{ g.year }}</h2>{% endif %}
+    {% if g.intro %}<div class="year-intro">{% if g.intro_fr %}<div class="l-en" lang="en">{{ g.intro | markdownify }}</div><div class="l-fr" lang="fr">{{ g.intro_fr | markdownify }}</div>{% else %}{{ g.intro | markdownify }}{% endif %}</div>{% endif %}
     <figure><img src="{{ g.src | relative_url }}" alt="{{ g.alt | escape }}" loading="lazy">{% if g.caption or g.text %}<figcaption>{% if g.caption %}{% if page.in_order %}{% assign jour = g.caption | replace: 'Day', 'Jour' %}{% else %}{% assign jour = nil %}{% endif %}<strong>{% include two.html en=g.caption fr=jour %}</strong>{% endif %}{% if g.text %}<details><summary>{% include t.html en="Read the text" fr="Lire le texte" %}</summary>{% if g.text_fr %}<div class="l-en" lang="en">{{ g.text | markdownify }}</div><div class="l-fr" lang="fr">{{ g.text_fr | markdownify }}</div>{% else %}{{ g.text | markdownify }}{% endif %}</details>{% endif %}</figcaption>{% endif %}</figure>
   {% endfor %}
   </div>
