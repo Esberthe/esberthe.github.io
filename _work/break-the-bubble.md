@@ -592,9 +592,7 @@ gallery:
       This is NOT a story about one isolated monster. This IS a story about a system that failed.
       The victims did everything right. It was the platform that had to act.
 
-      Match Group (owner of Hinge, Tinder, Match, Plenty of Fish, OkCupid):
-      → Controls half of the world's online dating market
-      → Valued at $8.5 billion
+      Match Group, the owner of Hinge, Tinder, Match, Plenty of Fish and OkCupid, controls half of the world's online dating market and is valued at $8.5 billion.
 
       This is not isolated (United States, 2022):
       → 48% of people who have used a dating app experienced at least one unwanted behaviour there
@@ -642,9 +640,7 @@ gallery:
       CE N'EST PAS une histoire sur un monstre isolé. C'EST une histoire sur un système qui a échoué.
       Les victimes ont tout fait correctement. C'est la plateforme qui devait agir.
 
-      Match Group (propriétaire de Hinge, Tinder, Match, Plenty of Fish, OkCupid) :
-      → Contrôle la moitié du marché mondial des rencontres en ligne
-      → 8,5 milliards de dollars de valeur
+      Match Group, propriétaire de Hinge, Tinder, Match, Plenty of Fish et OkCupid, contrôle la moitié du marché mondial des rencontres en ligne et vaut 8,5 milliards de dollars.
 
       Ce n'est pas isolé (États-Unis, 2022) :
       → 48 % des personnes qui ont utilisé une dating app y ont vécu au moins un comportement non désiré
