@@ -77,7 +77,7 @@ body_class: home
   <div>
     {% assign latest = site.posts | slice: 0, 7 %}
     {% include writing-list.html posts=latest %}
-    <a class="btn" href="{{ '/writing/' | relative_url }}"><span class="l-en" lang="en">Read all {{ site.posts | size }} texts</span><span class="l-fr" lang="fr">Lire les {{ site.posts | size }} textes</span></a>
+    <a class="btn" href="{{ '/writing/' | relative_url }}">{% include t.html en="Step into my thoughts" fr="Entrer dans mes pensées" %}</a>
   </div>
 </section>
 
