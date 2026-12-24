@@ -595,9 +595,10 @@ gallery:
       Match Group, the owner of Hinge, Tinder, Match, Plenty of Fish and OkCupid, controls half of the world's online dating market and is valued at $8.5 billion.
 
       This is not isolated (United States, 2022):
-      → 48% of people who have used a dating app experienced at least one unwanted behaviour there
-      → 56% of women under 50 who have used them received unsolicited sexual content
-      → 57% of women say these apps are not safe
+
+      - 48% of people who have used a dating app experienced at least one unwanted behaviour there
+      - 56% of women under 50 who have used them received unsolicited sexual content
+      - 57% of women say these apps are not safe
 
       Six women are now suing Match Group. In December 2026, a Denver judge refused to dismiss their lawsuit.
 
@@ -643,9 +644,10 @@ gallery:
       Match Group, propriétaire de Hinge, Tinder, Match, Plenty of Fish et OkCupid, contrôle la moitié du marché mondial des rencontres en ligne et vaut 8,5 milliards de dollars.
 
       Ce n'est pas isolé (États-Unis, 2022) :
-      → 48 % des personnes qui ont utilisé une dating app y ont vécu au moins un comportement non désiré
-      → 56 % des utilisatrices de moins de 50 ans ont reçu du contenu sexuel non sollicité
-      → 57 % des femmes disent que ces apps ne sont pas sûres
+
+      - 48 % des personnes qui ont utilisé une dating app y ont vécu au moins un comportement non désiré
+      - 56 % des utilisatrices de moins de 50 ans ont reçu du contenu sexuel non sollicité
+      - 57 % des femmes disent que ces apps ne sont pas sûres
 
       Six femmes poursuivent maintenant Match Group. En décembre 2026, un juge de Denver a refusé de rejeter leur poursuite.
 
