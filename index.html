@@ -2,51 +2,15 @@
 layout: default
 body_class: home
 ---
-{% assign i = '/assets/img/hero/' | relative_url %}
-{% if site.show_poster %}
-<section class="hero">
-  <div class="stage">
-    <h1><img class="h-always" src="{{ i }}always.webp" alt="Always"> <img class="h-unf" src="{{ i }}unforgettable.webp" alt="Unforgettable"></h1>
-    <img class="logo meta" src="{{ i }}meta.webp" alt="Meta">
-    <img class="logo canva" src="{{ i }}canva.webp" alt="Canva">
-    <img class="logo hubspot" src="{{ i }}hubspot.webp" alt="HubSpot">
-    <img class="logo wix" src="{{ i }}wix.webp" alt="Wix">
-    <img class="logo express" src="{{ i }}express.webp" alt="Adobe Express">
-    <img class="logo instagram" src="{{ i }}instagram.webp" alt="Instagram">
-    <img class="logo lightroom" src="{{ i }}lightroom.webp" alt="Adobe Lightroom">
-    <img class="logo charts" src="{{ i }}charts.webp" alt="">
-    <img class="logo mailchimp" src="{{ i }}mailchimp.webp" alt="Mailchimp">
-    <img class="logo wordpress" src="{{ i }}wordpress.webp" alt="WordPress">
-    <img class="logo analytics" src="{{ i }}analytics.webp" alt="Google Analytics">
-    <img class="signature" src="{{ i }}signature.webp" alt="Esberthe Elisée">
-    <img class="arrow" src="{{ i }}arrow.webp" alt="">
-    <img class="portrait" src="{{ i }}portrait.webp" alt="Portrait of Esberthe Elisée, smiling, in a lilac cardigan">
-  </div>
+<section class="entry">
+  <h1>
+    <span class="l-en" lang="en">I bring <b class="orange">ideas</b> to <b class="pink">life</b> that people <b class="lilac">won’t forget</b>.</span><span class="l-fr" lang="fr">Je <b class="orange">donne vie</b> à des <b class="pink">idées</b> qu’on <b class="lilac">n’oublie pas</b>.</span>
+  </h1>
+  <a class="btn" href="{{ '/work/' | relative_url }}">{% include t.html en="See my work" fr="Voir mes projets" %}</a>
+  <img src="{{ '/assets/img/hero/signature.webp' | relative_url }}" alt="Esberthe Elisée" width="1109" height="168">
 </section>
-{% else %}
-<section class="simple">
-  <h1><img src="{{ i }}signature.webp" alt="Esberthe Elisée" width="1109" height="168"></h1>
-  <p>{% include t.html en="Websites, campaigns and social media content. Poems and stories in French, Kreyòl and English." fr="Sites web, campagnes et contenu pour les réseaux sociaux. Poèmes et histoires en français, en kreyòl et en anglais." %}</p>
-</section>
-{% endif %}
 
 {% assign w = '/assets/img/work/' | relative_url %}
-<section class="bubble">
-  <div class="intro">
-    <h2>{% include t.html en="16 days of activism" fr="16 jours d’activisme" %}</h2>
-    <p>{% include t.html en="I imagined Break the Bubble, a campaign designed to raise awareness during the 16 Days of Activism Against Gender-Based Violence. Though fictional, it captures my vision of what a powerful, thought-provoking initiative could look like." fr="J’ai imaginé Break the Bubble, une campagne de sensibilisation pour les 16 jours d’activisme contre la violence basée sur le genre. Même fictive, elle traduit ma vision d’une initiative forte, qui pousse à réfléchir." %}</p>
-    <a class="btn" href="{{ '/work/break-the-bubble/' | relative_url }}">{% include t.html en="See the campaign" fr="Voir la campagne" %}</a>
-  </div>
-  <div class="strip" tabindex="0" role="group" aria-label="Campaign posters">
-    <img src="{{ w }}bubble-intro.webp" alt="Break the Bubble: 16 days, 16 myths, 16 truths" width="1024" height="1024">
-    <img src="{{ w }}bubble-01.webp" alt="Break the silence, not women" width="1024" height="1024" loading="lazy">
-    <img src="{{ w }}bubble-03.webp" alt="Your silence has a cost" width="1024" height="1024" loading="lazy">
-    <img src="{{ w }}bubble-06.webp" alt="Deepfakes, deep wounds" width="1024" height="1024" loading="lazy">
-    <img src="{{ w }}bubble-08.webp" alt="Violence knows your identity" width="1024" height="1024" loading="lazy">
-    <img src="{{ w }}bubble-together.webp" alt="Together we rise" width="1024" height="1024" loading="lazy">
-  </div>
-</section>
-
 <section class="pair">
   <a href="{{ '/work/leadership/' | relative_url }}">
     <img src="{{ w }}student-handbook.webp" alt="Poster for the free AéTSA student handbook" loading="lazy">
@@ -63,6 +27,22 @@ body_class: home
     <h2>{% include t.html en="A/B Testing" fr="Test A/B" %}</h2>
     <p>{% include t.html en="Two posters for the Ottawa Food Bank. Which one would work best?" fr="Deux affiches pour la Banque d’alimentation d’Ottawa. Laquelle marcherait le mieux ?" %}</p>
   </a>
+</section>
+
+<section class="bubble">
+  <div class="intro">
+    <h2>{% include t.html en="16 days of activism" fr="16 jours d’activisme" %}</h2>
+    <p>{% include t.html en="I imagined Break the Bubble, a campaign designed to raise awareness during the 16 Days of Activism Against Gender-Based Violence. Though fictional, it captures my vision of what a powerful, thought-provoking initiative could look like." fr="J’ai imaginé Break the Bubble, une campagne de sensibilisation pour les 16 jours d’activisme contre la violence basée sur le genre. Même fictive, elle traduit ma vision d’une initiative forte, qui pousse à réfléchir." %}</p>
+    <a class="btn" href="{{ '/work/break-the-bubble/' | relative_url }}">{% include t.html en="See the campaign" fr="Voir la campagne" %}</a>
+  </div>
+  <div class="strip" tabindex="0" role="group" aria-label="Campaign posters">
+    <img src="{{ w }}bubble-intro.webp" alt="Break the Bubble: 16 days, 16 myths, 16 truths" width="1024" height="1024">
+    <img src="{{ w }}bubble-01.webp" alt="Break the silence, not women" width="1024" height="1024" loading="lazy">
+    <img src="{{ w }}bubble-03.webp" alt="Your silence has a cost" width="1024" height="1024" loading="lazy">
+    <img src="{{ w }}bubble-06.webp" alt="Deepfakes, deep wounds" width="1024" height="1024" loading="lazy">
+    <img src="{{ w }}bubble-08.webp" alt="Violence knows your identity" width="1024" height="1024" loading="lazy">
+    <img src="{{ w }}bubble-together.webp" alt="Together we rise" width="1024" height="1024" loading="lazy">
+  </div>
 </section>
 
 <section class="writing">

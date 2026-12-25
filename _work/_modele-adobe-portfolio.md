@@ -7,7 +7,7 @@
 title: Nom du projet en anglais
 title_fr: Nom du projet en français        # les lignes _fr sont facultatives
 order: 6                # la position dans la liste
-color: "#c3b0e0"        # charte : orange #fb5a0b, lilas #c3b0e0, rose #f878a6
+color: "#c3b0e0"        # charte : orange #fb5a0b, lilas #c3b0e0, rose #f37aa7
 summary: Une phrase en anglais qui résume le projet.
 summary_fr: La même phrase en français.
 image: /assets/img/work/mon-image.webp

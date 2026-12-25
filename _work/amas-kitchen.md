@@ -2,7 +2,7 @@
 title: Blog and Website Designing
 title_fr: "Création de blogue et de site web"
 order: 3
-color: "#f878a6"
+color: "#f37aa7"
 summary: Ama’s Kitchen, a cooking blog about family, culture and connection.
 summary_fr: "Ama’s Kitchen, un blogue de cuisine sur la famille, la culture et le partage."
 image: /assets/img/work/amas-kitchen.webp
