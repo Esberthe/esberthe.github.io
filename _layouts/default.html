@@ -13,8 +13,8 @@
 {% include ui-lang.html %}
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 {% feed_meta %}
-{% if jekyll.environment == 'production' and site.google_analytics %}{% include analytics.html %}{% endif %}
-</head>
+{% if site.google_site_verification %}<meta name="google-site-verification" content="{{ site.google_site_verification | escape }}">
+{% endif %}</head>
 <body class="{% if page.url == '/' or page.url contains '/work/' %}bilingual{% endif %}">
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
@@ -39,8 +39,11 @@
     {% if site.instagram_username %}<a href="https://www.instagram.com/{{ site.instagram_username }}">Instagram</a>{% endif %}
     <a href="{{ site.linkedin_url }}">LinkedIn</a>
     <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+    {% if site.google_tag_manager %}<a href="{{ '/privacy/' | relative_url }}">{% include t.html en="Privacy" fr="Confidentialité" %}</a>
+    <button type="button" class="consent-open">{% include t.html en="Cookie choices" fr="Choix des témoins" %}</button>{% endif %}
   </p>
 </footer>
+{% if site.google_tag_manager %}{% include consent.html %}{% endif %}
 <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
 </body>
 </html>

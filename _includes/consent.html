@@ -1,0 +1,9 @@
+<section class="consent" aria-label="Cookies / Témoins" data-gtm="{{ site.google_tag_manager | escape }}" hidden>
+  <p>{% include t.html en="I’d like to use Google Analytics to see which pages people visit. It places cookies on your device, only if you accept." fr="J’aimerais utiliser Google Analytics pour savoir quelles pages sont visitées. Il place des témoins (cookies) sur votre appareil, seulement si vous acceptez." %}
+  <a href="{{ '/privacy/' | relative_url }}">{% include t.html en="Learn more" fr="En savoir plus" %}</a></p>
+  <div>
+    <button type="button" class="btn" data-consent="denied">{% include t.html en="Decline" fr="Refuser" %}</button>
+    <button type="button" class="btn" data-consent="granted">{% include t.html en="Accept" fr="Accepter" %}</button>
+  </div>
+</section>
+<script src="{{ '/assets/js/consent.js' | relative_url }}" defer></script>

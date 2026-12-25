@@ -100,7 +100,7 @@ cite{font-size:17px;font-style:normal;font-weight:500}
 
 .foot{background:var(--ink);color:#fff;display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center;padding:34px var(--gut)}
 .foot img{width:220px;filter:invert(1)}
-.foot p{margin:0;display:flex;gap:26px}
+.foot p{margin:0;display:flex;flex-wrap:wrap;gap:4px 26px}
 .foot a{padding:8px 0;font-weight:400}
 
 /* Pages de liste */
@@ -200,3 +200,12 @@ cite{font-size:17px;font-style:normal;font-weight:500}
 .gallery summary{cursor:pointer;padding:8px 0;font-weight:500;text-decoration:underline;text-underline-offset:.18em}
 .gallery details[open] summary{margin-bottom:8px}
 @media (min-width:761px){.top nav{margin-left:auto}.lang-switch{order:1}}
+
+/* Consentement aux statistiques */
+.consent{position:fixed;inset:auto 0 0;z-index:20;display:flex;flex-wrap:wrap;gap:14px 32px;align-items:center;justify-content:space-between;padding:18px var(--gut);background:var(--paper);border-top:1.5px solid var(--ink);font-size:16px;font-weight:400}
+.consent[hidden]{display:none}
+.consent p{margin:0;flex:1 1 320px;max-width:70ch}
+.consent div{display:flex;gap:12px}
+.consent button{font-family:inherit;font-size:16px;color:inherit;min-height:44px;cursor:pointer}
+.consent button:hover{color:#fff}
+.consent-open{font:inherit;font-weight:400;color:inherit;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}

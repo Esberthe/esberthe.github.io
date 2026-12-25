@@ -13,7 +13,13 @@ show_poster: true
 # instagram_username: sberly_   (enlève le # pour afficher Instagram)
 linkedin_url: https://www.linkedin.com/in/esberthe-elisée-280
 contact_form: https://forms.gle/z8jiSEzRTXA4ChhS9
-google_analytics: G-C4Z7H1Z2PN
+
+# Statistiques de visites. Tant que ces deux lignes sont vides, rien n'est chargé.
+# google_tag_manager : l'identifiant GTM-XXXXXXX du conteneur. Google Analytics se règle
+#   dans Tag Manager, pas ici. Rien n'est chargé avant l'accord du visiteur.
+# google_site_verification : seulement la valeur de content="..." dans la balise de Search Console.
+google_tag_manager:
+google_site_verification:
 
 permalink: /writing/:title/
 

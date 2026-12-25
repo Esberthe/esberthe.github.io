@@ -66,6 +66,10 @@ Pour présenter l'année, ajoute sous `year:` un petit texte `intro: |` en angla
 
 Dans `_work/break-the-bubble.md`, sous l'affiche, ajoute `text: |` puis ton texte, avec six espaces au début de chaque ligne (regarde Day 1 comme modèle). Il apparaît sous « Read the text ». Pour la version française, ajoute de la même façon `text_fr: |` en dessous.
 
+## Statistiques de visites (Google)
+
+Dans `_config.yml`, colle l'identifiant `GTM-…` après `google_tag_manager:` et la valeur de la balise Search Console après `google_site_verification:`. Google Analytics se règle dans Tag Manager. La bannière de consentement, la page Confidentialité et le lien « Choix des témoins » apparaissent dès que l'identifiant est là. Rien n'est chargé avant que le visiteur accepte. Tag Manager ne doit contenir que des balises Google Analytics : la publicité est toujours refusée par le site.
+
 ## Voir le site sur son ordinateur
 
 ```
