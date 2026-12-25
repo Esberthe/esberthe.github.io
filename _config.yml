@@ -17,7 +17,7 @@ contact_form: https://forms.gle/z8jiSEzRTXA4ChhS9
 # Statistiques de visites. Tant que ces deux lignes sont vides, rien n'est chargé.
 # google_tag_manager : l'identifiant GTM-XXXXXXX du conteneur. Google Analytics se règle
 #   dans Tag Manager, pas ici. Rien n'est chargé avant l'accord du visiteur.
-# google_site_verification : seulement la valeur de content="..." dans la balise de Search Console.
+# google_site_verification : inutile ici, la validation passe par le fichier google3e99f9edac458dec.html (ne pas le supprimer).
 google_tag_manager: GTM-5NGBWL6R
 google_site_verification:
 
@@ -34,9 +34,12 @@ defaults:
     values: { layout: post }
   - scope: { path: "", type: work }
     values: { layout: work }
+  - scope: { path: google3e99f9edac458dec.html }
+    values: { sitemap: false }
 
 plugins:
   - jekyll-feed
+  - jekyll-sitemap
 
 # Dans un fichier .md, chaque retour à la ligne est gardé : pratique pour les poèmes.
 kramdown:
