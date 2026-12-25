@@ -18,7 +18,7 @@ contact_form: https://forms.gle/z8jiSEzRTXA4ChhS9
 # google_tag_manager : l'identifiant GTM-XXXXXXX du conteneur. Google Analytics se règle
 #   dans Tag Manager, pas ici. Rien n'est chargé avant l'accord du visiteur.
 # google_site_verification : seulement la valeur de content="..." dans la balise de Search Console.
-google_tag_manager:
+google_tag_manager: GTM-5NGBWL6R
 google_site_verification:
 
 permalink: /writing/:title/
