@@ -1,4 +1,4 @@
-# esberthe.com
+# Site d’Esberthe Elisée
 
 Le site d'Esberthe Elisée : portfolio, poèmes et histoires. Il est fait avec Jekyll et GitHub Pages le construit tout seul.
 
