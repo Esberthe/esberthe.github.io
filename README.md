@@ -60,7 +60,7 @@ L'accueil est en français et en anglais. Chaque texte est dans `index.html` (et
 
 Change les deux versions. N'utilise pas de guillemets droits `"` à l'intérieur du texte.
 
-La grande phrase de l'entrée est tout en haut de `index.html`, en anglais puis en français. Un mot entre `<b class="orange">` et `</b>` est en gras et en couleur (choix : `orange`, `pink`, `lilac`).
+La grande phrase de l'entrée est tout en haut de `index.html`, en anglais puis en français. Un mot entre `<b class="orange">` et `</b>` est en gras et surligné en couleur (choix : `orange`, `pink`, `lilac`).
 
 Pour présenter l'année, ajoute sous `year:` un petit texte `intro: |` en anglais et `intro_fr: |` en français (regarde 2025 comme modèle).
 
